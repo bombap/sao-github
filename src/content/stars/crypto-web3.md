@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-02
+publishDate: 2026-12-03
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11
@@ -65,7 +65,7 @@ Backend Node và frontend mẫu tích hợp API lịch sử giao dịch Solana c
 
 Mẫu hợp đồng Jetton (token chuẩn TON) viết bằng Tact, kèm lưu ý TEP-74 và luồng transfer qua ví Jetton của người gửi. Dành cho dev bắt đầu phát hành hoặc tùy biến token trên TON.
 
-`TypeScript` · **117** stars · 09/11/2026
+`TypeScript` · **116** stars · 03/12/2026
 
 ### [cxcx-ai/solana-dex-parser](https://github.com/cxcx-ai/solana-dex-parser)
 
@@ -79,7 +79,7 @@ Thư viện TypeScript parse giao dịch swap trên các DEX Solana như Jupiter
 
 两套 Codex + Blender 工作流：参考视频复刻与原创白模动画 → 提示词 → AI 视频生成
 
-`—` · **104** stars · 30/11/2026
+`—` · **105** stars · 03/12/2026
 
 ### [tetsuroba/uniswap-universal-decoder](https://github.com/tetsuroba/uniswap-universal-decoder)
 
