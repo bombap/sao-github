@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-06
+publishDate: 2026-12-07
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11

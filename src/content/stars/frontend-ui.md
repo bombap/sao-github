@@ -1,7 +1,7 @@
 ---
 title: "Frontend / UI kit"
 description: "React, Vue, shadcn, editor, canvas."
-publishDate: 2026-12-06
+publishDate: 2026-12-07
 language: vi
 category: "Frontend / UI kit"
 count: 43
@@ -21,7 +21,7 @@ Môi trường frontend để xây, xem và kiểm thử UI component/trang tác
 
 *Mô tả gốc:* Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
 
-`TypeScript` · **91,895** stars · 06/12/2026
+`TypeScript` · **91,912** stars · 07/12/2026
 
 `angular` `components` `design-systems` `documentation` `html` `javascript`
 
@@ -31,7 +31,7 @@ NextChat là ứng dụng chat AI gọn nhẹ, hỗ trợ Claude, DeepSeek, GPT-
 
 *Mô tả gốc:* ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.
 
-`TypeScript` · **88,981** stars · 05/12/2026
+`TypeScript` · **88,985** stars · 07/12/2026
 
 `calclaude` `claude` `cross-platform` `desktop` `fe` `gemini`
 
@@ -41,7 +41,7 @@ CRM mã nguồn mở thay Salesforce, cho phép định nghĩa đối tượng, 
 
 *Mô tả gốc:* The open alternative to Salesforce, designed for AI.
 
-`TypeScript` · **61,920** stars · 05/12/2026
+`TypeScript` · **61,951** stars · 07/12/2026
 
 `crm` `crm-system` `customer` `good-first-issue` `graphql` `hacktoberfest`
 
@@ -51,7 +51,7 @@ Framework kiểm thử end-to-end cho mọi thứ chạy trên trình duyệt, t
 
 *Mô tả gốc:* Fast, easy and reliable testing for anything that runs in a browser.
 
-`TypeScript` · **51,080** stars · 05/12/2026
+`TypeScript` · **51,083** stars · 06/12/2026
 
 `ai-testing` `automated-testing` `automation` `browser-automation` `component-testing` `cypress`
 
@@ -61,7 +61,7 @@ Công cụ mã nguồn mở biến JSON, YAML, XML, CSV thành đồ thị/cây 
 
 *Mô tả gốc:* ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
 
-`TypeScript` · **44,696** stars · 05/12/2026
+`TypeScript` · **44,701** stars · 06/12/2026
 
 `csv` `diagrams` `graph` `json` `nextjs` `react`
 
@@ -71,7 +71,7 @@ Trình phát video HTML5 mã nguồn mở cho web, hỗ trợ HLS/DASH và hệ 
 
 *Mô tả gốc:* Video.js v10 - open source media player framework for HTML and React.
 
-`TypeScript` · **40,289** stars · 05/12/2026
+`TypeScript` · **40,289** stars · 06/12/2026
 
 `dash` `hls` `html` `html5` `html5-audio` `html5-video`
 
@@ -81,7 +81,7 @@ Backend headless bọc SQL thành REST/GraphQL, Studio quản lý trực quan v�
 
 *Mô tả gốc:* The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
 
-`TypeScript` · **38,856** stars · 05/12/2026
+`TypeScript` · **38,863** stars · 06/12/2026
 
 `api` `app` `cms` `composable` `data-visualization` `database`
 
@@ -91,7 +91,7 @@ Thư viện component React (trước là NextUI) kết hợp React Aria và Tai
 
 *Mô tả gốc:* 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
 
-`TypeScript` · **31,363** stars · 05/12/2026
+`TypeScript` · **31,364** stars · 06/12/2026
 
 `component-library` `components` `library` `reactjs`
 
@@ -101,7 +101,7 @@ Trình vẽ sơ đồ database trên web: import schema bằng một câu query,
 
 *Mô tả gốc:* Database diagrams editor that allows you to visualize and design your DB with a single query.
 
-`TypeScript` · **23,205** stars · 06/12/2026
+`TypeScript` · **23,206** stars · 06/12/2026
 
 `database` `db` `db-migration` `editor` `erd` `mariadb`
 
@@ -111,7 +111,7 @@ Danh sách chọn lọc thư viện, component và tài nguyên xoay quanh shadc
 
 *Mô tả gốc:* A curated list of awesome things related to shadcn/ui.
 
-`TypeScript` · **20,907** stars · 05/12/2026
+`TypeScript` · **20,909** stars · 06/12/2026
 
 `awesome` `awesome-list` `list` `open-source` `resources` `shad`
 
@@ -121,7 +121,7 @@ Framework Generative UI: AI sinh giao diện từ prompt nhưng chỉ trong cata
 
 *Mô tả gốc:* The Generative UI framework
 
-`TypeScript` · **19,975** stars · 05/12/2026
+`TypeScript` · **19,981** stars · 07/12/2026
 
 ### [google-gemini/cookbook](https://github.com/google-gemini/cookbook)
 
@@ -129,7 +129,7 @@ Kho notebook hướng dẫn và ví dụ thực tế cho Gemini API, từ quicks
 
 *Mô tả gốc:* Examples and guides for using the Gemini API
 
-`Jupyter Notebook` · **18,148** stars · 05/12/2026
+`Jupyter Notebook` · **18,159** stars · 06/12/2026
 
 `gemini` `gemini-api`
 
@@ -139,7 +139,7 @@ Template SaaS Next.js có landing, pricing Stripe, auth JWT, dashboard team và 
 
 *Mô tả gốc:* Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 
-`TypeScript` · **16,289** stars · 05/12/2026
+`TypeScript` · **16,288** stars · 06/12/2026
 
 `nextjs` `postgres` `shadcn-ui` `stripe`
 
@@ -149,7 +149,7 @@ Thư viện React/TypeScript dựng giao diện chat AI kiểu ChatGPT với str
 
 *Mô tả gốc:* Typescript/React Library for AI Chat 💬🚀
 
-`TypeScript` · **13,551** stars · 05/12/2026
+`TypeScript` · **13,557** stars · 07/12/2026
 
 `ai-chatbot` `base-ui` `chatbot` `conversational-ai` `copilot` `radix-ui`
 
@@ -159,7 +159,7 @@ Trợ lý email AI mã nguồn mở: sắp hộp thư, soạn nháp theo giọng
 
 *Mô tả gốc:* The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.
 
-`TypeScript` · **13,237** stars · 06/12/2026
+`TypeScript` · **13,240** stars · 06/12/2026
 
 `ai` `email` `gmail` `loops` `nextjs` `openai`
 
@@ -169,7 +169,7 @@ Trợ lý email AI mã nguồn mở: sắp hộp thư, soạn nháp theo giọng
 
 *Mô tả gốc:* An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
 
-`TypeScript` · **11,278** stars · 05/12/2026
+`TypeScript` · **11,280** stars · 06/12/2026
 
 `markdown` `memos` `nextjs` `notebook` `openai` `postgres`
 
@@ -177,7 +177,7 @@ Trợ lý email AI mã nguồn mở: sắp hộp thư, soạn nháp theo giọng
 
 Vue port of shadcn-ui
 
-`TypeScript` · **10,880** stars · 05/12/2026
+`TypeScript` · **10,882** stars · 06/12/2026
 
 `accessible` `component-library` `radix-vue` `reka-ui` `shadcn` `shadcn-ui`
 
@@ -187,7 +187,7 @@ Trình chỉnh theme trực quan cho Tailwind CSS và shadcn/ui, kèm preset s�
 
 *Mô tả gốc:* A visual no-code theme editor for shadcn/ui components
 
-`TypeScript` · **10,608** stars · 05/12/2026
+`TypeScript` · **10,614** stars · 06/12/2026
 
 `shadcn` `shadcn-theme` `shadcn-theme-editor` `shadcn-ui` `tailwindcss` `tailwindcss-v4`
 
@@ -197,7 +197,7 @@ Trình chỉnh theme trực quan cho Tailwind CSS và shadcn/ui, kèm preset s�
 
 *Mô tả gốc:* Open source Claude Artifacts – built with Llama 3.1 405B
 
-`TypeScript` · **7,165** stars · 05/12/2026
+`TypeScript` · **7,166** stars · 06/12/2026
 
 ### [Jonghakseo/chrome-extension-boilerplate-react-vite](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite)
 
@@ -205,7 +205,7 @@ Boilerplate React + TypeScript + Vite/Turborepo (Tailwind, MV3, HMR, i18n, Webdr
 
 *Mô tả gốc:* Chrome Extension Boilerplate with React + Vite + Typescript
 
-`TypeScript` · **4,887** stars · 05/12/2026 · **đã archive**
+`TypeScript` · **4,886** stars · 06/12/2026 · **đã archive**
 
 ### [ln-dev7/circle](https://github.com/ln-dev7/circle)
 
@@ -213,7 +213,7 @@ Giao diện quản lý dự án lấy cảm hứng Linear, xây bằng Next.js v
 
 *Mô tả gốc:* UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.
 
-`TypeScript` · **4,784** stars · 04/12/2026
+`TypeScript` · **4,784** stars · 06/12/2026
 
 `linear` `shadcn-ui` `template`
 
@@ -223,7 +223,7 @@ Thư viện component composable, accessible bổ sung cho shadcn/ui, bọc logi
 
 *Mô tả gốc:* A custom registry of composable, accessible and extensible components designed for use with shadcn/ui. Free and open source, forever.
 
-`TypeScript` · **4,000** stars · 05/12/2026
+`TypeScript` · **4,000** stars · 06/12/2026
 
 `accessible` `components` `composable` `react` `shadcn-ui` `typescript`
 
@@ -231,7 +231,7 @@ Thư viện component composable, accessible bổ sung cho shadcn/ui, bọc logi
 
 一饭封神：一个基于 AI 的智能菜谱生成平台，支持中华八大菜系 + 国际料理，提供营养分析、酒水推荐、菜谱效果图生成等全方位烹饪指导。
 
-`Vue` · **3,614** stars · 05/12/2026
+`Vue` · **3,615** stars · 06/12/2026
 
 `ai` `gpt` `vibe-coding`
 
@@ -251,7 +251,7 @@ CLI trợ lý lập trình với DeepSeek: hội thoại terminal, hiện chain-
 
 *Mô tả gốc:* A powerful coding assistant application that integrates with the DeepSeek API to process user conversations and generate structured JSON responses. Through an intuitive command-line interface, it can read local file contents, create new files, and apply diff edits to existing files in real time.
 
-`Python` · **2,235** stars · 05/12/2026
+`Python` · **2,236** stars · 06/12/2026
 
 ### [starc007/ui-components](https://github.com/starc007/ui-components)
 
@@ -259,7 +259,7 @@ Thư viện component chuyển động cho React/Next.js, copy mã nguồn vào 
 
 *Mô tả gốc:* Free animated components for React, Next.js and React Native.
 
-`TypeScript` · **2,088** stars · 05/12/2026
+`TypeScript` · **2,102** stars · 06/12/2026
 
 `animated-components` `animation` `beui` `component-library` `expo` `framer-motion`
 
@@ -267,7 +267,7 @@ Thư viện component chuyển động cho React/Next.js, copy mã nguồn vào 
 
 ComfyUI MiniMax H3 Director workflow
 
-`—` · **1,638** stars · 05/12/2026
+`—` · **1,645** stars · 07/12/2026
 
 ### [lakshaybhushan/vecto3d](https://github.com/lakshaybhushan/vecto3d)
 
@@ -293,7 +293,7 @@ Bộ component UI terminal cho React, dựng trên Ink và OpenTUI, tương thí
 
 High-performance React Native  and React components .
 
-`TypeScript` · **1,028** stars · 05/12/2026
+`TypeScript` · **1,030** stars · 06/12/2026
 
 `expo` `expo-ui` `react-native` `react-native-component` `shadcn-ui`
 
@@ -321,7 +321,7 @@ Nền tảng open-source dùng AI để sinh, xem trước và deploy ứng dụ
 
 Small browser games as isometric pixel dioramas. No build step, no dependencies.
 
-`HTML` · **688** stars · 05/12/2026
+`HTML` · **692** stars · 06/12/2026
 
 ### [coi/coi](https://github.com/coi/coi)
 
