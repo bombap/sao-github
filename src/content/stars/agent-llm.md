@@ -1,7 +1,7 @@
 ---
 title: "Agent / LLM framework"
 description: "Orchestration, multi-agent, SDK chat."
-publishDate: 2026-12-07
+publishDate: 2026-12-08
 language: vi
 category: "Agent / LLM framework"
 count: 70
@@ -21,7 +21,7 @@ Khung agent mã nguồn mở của DeepSeek: mọi thứ (model, tool, sandbox, 
 
 *Mô tả gốc:* DeepSeek Harness: Everything is a Plugin.
 
-`TypeScript` · **291,574** stars · 07/12/2026
+`TypeScript` · **292,083** stars · 08/12/2026
 
 `ai-agents` `cordis` `dsh` `dsh-plugin`
 
@@ -31,9 +31,17 @@ Công cụ lên lịch và quản lý bài đăng mạng xã hội có AI, analy
 
 *Mô tả gốc:* 📨 The ultimate agentic social media scheduling tool 🤖
 
-`TypeScript` · **43,199** stars · 07/12/2026
+`TypeScript` · **43,292** stars · 08/12/2026
 
 `agents` `ai-agents` `cli` `mcp` `nextjs` `open-source`
+
+### [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
+
+The headless browser for AI agents and web scraping
+
+`Rust` · **39,295** stars · 08/12/2026
+
+`antidetect` `antidetect-browser` `browser` `browser-automation` `cdp` `headless`
 
 ### [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)
 
@@ -41,17 +49,9 @@ SDK full-stack để gắn agent vào giao diện người dùng: chat, Generati
 
 *Mô tả gốc:* The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
 
-`TypeScript` · **39,157** stars · 06/12/2026
+`TypeScript` · **39,180** stars · 08/12/2026
 
 `agent` `agent-native` `agentic-ai` `agents` `ai` `ai-agent`
-
-### [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
-
-The headless browser for AI agents and web scraping
-
-`Rust` · **39,113** stars · 07/12/2026
-
-`antidetect` `antidetect-browser` `browser` `browser-automation` `cdp` `headless`
 
 ### [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT)
 
@@ -59,7 +59,7 @@ Giao diện web để đặt tên, cấu hình mục tiêu và chạy AI agent t
 
 *Mô tả gốc:* 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.
 
-`TypeScript` · **36,265** stars · 06/12/2026 · **đã archive**
+`TypeScript` · **36,267** stars · 08/12/2026 · **đã archive**
 
 `agent` `agentgpt` `agents` `agi` `ai` `ai-agents`
 
@@ -69,7 +69,7 @@ Composio cung cấp SDK và hơn 1000 toolkit đã xác thực sẵn để agent
 
 *Mô tả gốc:* Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
 
-`TypeScript` · **31,471** stars · 06/12/2026
+`TypeScript` · **31,499** stars · 08/12/2026
 
 `agentic-ai` `agents` `ai` `ai-agents` `aiagents` `developer-tools`
 
@@ -79,7 +79,7 @@ Công cụ gói toàn bộ codebase thành một file tối ưu cho AI, kèm đ�
 
 *Mô tả gốc:* 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.
 
-`TypeScript` · **29,673** stars · 07/12/2026
+`TypeScript` · **29,724** stars · 08/12/2026
 
 `ai` `anthropic` `artificial-intelligence` `chatbot` `chatgpt` `claude`
 
@@ -89,7 +89,7 @@ Trợ lý AI tự chủ chạy 100% local: duyệt web, viết code và chia vi�
 
 *Mô tả gốc:* Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.
 
-`Python` · **27,718** stars · 06/12/2026
+`Python` · **27,722** stars · 08/12/2026
 
 `agentic-ai` `agents` `ai` `autonomous-agents` `deepseek-r1` `llm`
 
@@ -99,7 +99,7 @@ SDK điều khiển trình duyệt dành cho agent AI, API gần Playwright kèm
 
 *Mô tả gốc:* The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.
 
-`TypeScript` · **26,275** stars · 06/12/2026
+`TypeScript` · **26,284** stars · 08/12/2026
 
 `agents` `ai` `ai-agents` `browser-agent` `browser-automation` `cdp`
 
@@ -109,7 +109,7 @@ Nền tảng tự động hóa workflow mã nguồn mở kiểu Zapier, mở r�
 
 *Mô tả gốc:* AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
 
-`TypeScript` · **25,925** stars · 06/12/2026
+`TypeScript` · **25,947** stars · 08/12/2026
 
 `ai-agent` `ai-agent-tools` `ai-agents` `ai-agents-framework` `mcp` `mcp-server`
 
@@ -119,7 +119,7 @@ Nền tảng mã nguồn mở kết hợp AI và no-code để dựng hệ thố
 
 *Mô tả gốc:* NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.
 
-`TypeScript` · **25,154** stars · 07/12/2026
+`TypeScript` · **25,168** stars · 08/12/2026
 
 `admin-dashboard` `agent-harness` `agent-orchestration` `ai-governance` `ai-tools` `coding-agent`
 
@@ -127,7 +127,7 @@ Nền tảng mã nguồn mở kết hợp AI và no-code để dựng hệ thố
 
 Fastest and cheapest web agent
 
-`Python` · **24,878** stars · 07/12/2026
+`Python` · **24,900** stars · 08/12/2026
 
 ### [google/adk-python](https://github.com/google/adk-python)
 
@@ -135,7 +135,7 @@ Framework Python mã nguồn mở, code-first để xây, đánh giá và triể
 
 *Mô tả gốc:* An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
 
-`Python` · **22,579** stars · 06/12/2026
+`Python` · **22,595** stars · 08/12/2026
 
 `agent` `agentic` `agentic-ai` `agents` `agents-sdk` `ai`
 
@@ -155,7 +155,7 @@ Framework agent AI mã nguồn mở cho agent một môi trường Linux đầy 
 
 *Mô tả gốc:* Agent Zero AI framework
 
-`Python` · **20,072** stars · 06/12/2026
+`Python` · **20,082** stars · 07/12/2026
 
 `agent` `ai` `assistant` `autonomous` `linux` `zero`
 
@@ -165,7 +165,7 @@ Biến repo GitHub (công khai hoặc private) thành sơ đồ kiến trúc tư
 
 *Mô tả gốc:* Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
 
-`TypeScript` · **19,236** stars · 06/12/2026
+`TypeScript` · **19,272** stars · 08/12/2026
 
 `ai` `architecture-diagram` `code` `code-visualization` `codebase-visualization` `developer-tools`
 
@@ -175,7 +175,7 @@ Biến repo GitHub (công khai hoặc private) thành sơ đồ kiến trúc tư
 
 *Mô tả gốc:* Your agent team, in one group chat.
 
-`TypeScript` · **18,350** stars · 06/12/2026
+`TypeScript` · **18,355** stars · 08/12/2026
 
 `agents` `agents-sdk` `ai` `ai-agents` `ai-agents-automation` `chatgpt`
 
@@ -185,7 +185,7 @@ Nền tảng (đã archive) kiểu chợ công cụ MCP/API trả phí cho LLM, 
 
 *Mô tả gốc:* Your API ⇒ Paid MCP. Instantly.
 
-`TypeScript` · **18,074** stars · 04/12/2026 · **đã archive**
+`TypeScript` · **18,075** stars · 07/12/2026 · **đã archive**
 
 `agents` `ai` `llms` `openai`
 
@@ -203,7 +203,7 @@ Framework Python để dựng ứng dụng chat AI sẵn sàng production nhanh,
 
 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
 
-`TypeScript` · **11,867** stars · 07/12/2026
+`TypeScript` · **11,927** stars · 08/12/2026
 
 `ai` `chinese` `content-curation` `daily-digest` `docker-compose` `llm`
 
@@ -213,7 +213,7 @@ Danh mục hơn 120 thư viện LLM được xếp theo nhóm như training, RAG
 
 *Mô tả gốc:* A curated list of  120+ LLM libraries category wise.
 
-`—` · **11,215** stars · 06/12/2026
+`—` · **11,222** stars · 08/12/2026
 
 `ai-engineer` `generative-ai` `large-language-models` `llm-engineer` `llms`
 
@@ -221,7 +221,7 @@ Danh mục hơn 120 thư viện LLM được xếp theo nhóm như training, RAG
 
 面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow2api、newapi 等渠道接入。
 
-`TypeScript` · **10,976** stars · 07/12/2026
+`TypeScript` · **11,011** stars · 08/12/2026
 
 ### [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad)
 
@@ -239,7 +239,7 @@ Framework TypeScript điều phối multi-agent: đưa mục tiêu, tự lập D
 
 *Mô tả gốc:* Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.
 
-`TypeScript` · **7,095** stars · 06/12/2026
+`TypeScript` · **7,096** stars · 08/12/2026
 
 `agent-framework` `agent-orchestration` `agentic-ai` `ai-agents` `ai-governance` `anthropic`
 
@@ -257,7 +257,7 @@ Framework mã nguồn mở (AgentOS) để xây agent AI, gọi LLM/tool và đi
 
 *Mô tả gốc:* AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x
 
-`Python` · **5,109** stars · 06/12/2026
+`Python` · **5,114** stars · 08/12/2026
 
 `a2a` `ag2` `agent-framework` `agentic` `agentic-ai` `ai`
 
@@ -267,7 +267,7 @@ SDK JavaScript/TypeScript nhẹ để dựng workflow đa agent với tool, guar
 
 *Mô tả gốc:* A lightweight, powerful framework for multi-agent workflows and voice agents
 
-`TypeScript` · **4,069** stars · 06/12/2026
+`TypeScript` · **4,072** stars · 07/12/2026
 
 `agents` `openai` `openai-api` `realtime-api` `typescript`
 
@@ -277,7 +277,7 @@ Bộ công cụ Python/TypeScript xây agent và hệ multi-agent sẵn sàng pr
 
 *Mô tả gốc:* Build production-ready AI agents in both Python and Typescript.
 
-`Python` · **3,460** stars · 04/12/2026
+`Python` · **3,461** stars · 07/12/2026
 
 `agents` `ai` `ai-agent` `beeai` `framework` `llm`
 
@@ -285,7 +285,7 @@ Bộ công cụ Python/TypeScript xây agent và hệ multi-agent sẵn sàng pr
 
 x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros
 
-`Zig` · **2,957** stars · 07/12/2026
+`Zig` · **2,961** stars · 07/12/2026
 
 `ai-agents` `ai-debugging` `binary-analysis` `claude` `claude-code` `malware-analysis`
 
@@ -293,7 +293,7 @@ x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg tha
 
 ✨多agent实现全自动AI小说生成
 
-`Go` · **2,424** stars · 06/12/2026
+`Go` · **2,428** stars · 07/12/2026
 
 `agents` `ai` `ai-agents` `go` `llm` `novel`
 
@@ -301,7 +301,7 @@ x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg tha
 
 【影策】立志做好一个能让 个人OPC/团队/企业 放心并且免费的企业级画布系统，面向 AI 影视创作的开源无限画布工作台，集成多模态生成、分镜编排、素材管理与 Agent 工作流。
 
-`TypeScript` · **2,196** stars · 07/12/2026
+`TypeScript` · **2,215** stars · 08/12/2026
 
 ### [midday-ai/ai-sdk-tools](https://github.com/midday-ai/ai-sdk-tools)
 
@@ -327,7 +327,7 @@ Danh sách chọn lọc công cụ, framework và tài nguyên để xây agent 
 
 *Mô tả gốc:* 🔥 A list of tools, frameworks, and resources for building AI web agents
 
-`Python` · **1,623** stars · 06/12/2026
+`Python` · **1,624** stars · 07/12/2026
 
 `ai` `ai-agents` `awesome` `awesome-list` `browser-automation` `llms`
 
@@ -337,7 +337,7 @@ Framework JavaScript xây hệ multi-agent theo mô hình Kanban: tạo, điều
 
 *Mô tả gốc:* KaibanJS is a JavaScript-native framework for building and managing multi-agent systems  with a Kanban-inspired approach.
 
-`TypeScript` · **1,489** stars · 05/12/2026
+`TypeScript` · **1,488** stars · 08/12/2026
 
 `agentic` `agentic-framework` `agenticjs` `agents` `ai` `javascript`
 
@@ -365,7 +365,7 @@ Template dựng nền tảng automation workflow kéo-thả (React Flow) với A
 
 *Mô tả gốc:* Visual AI workflow automation platform
 
-`TypeScript` · **1,249** stars · 06/12/2026
+`TypeScript` · **1,250** stars · 07/12/2026
 
 `agents` `ai` `workflows`
 
@@ -385,7 +385,7 @@ Bộ SDK (đã lưu trữ) giúp gắn ví blockchain và hàng trăm công cụ
 
 *Mô tả gốc:* [Archived] Read-only historical snapshot. No issues, PRs, or updates. Use as-is.
 
-`TypeScript` · **1,018** stars · 03/12/2026
+`TypeScript` · **1,019** stars · 08/12/2026
 
 `agents` `ai` `blockchain` `crypto`
 
@@ -425,7 +425,7 @@ Trình đọc RSS nhẹ, gộp nhiều nguồn và tóm tắt bài bằng LLM, t
 
 *Mô tả gốc:* 😋 AI-powered, Lightweight RSS Reader. Supports: GitHub Pages | Vercel | Alibaba Cloud ESA Pages | Docker
 
-`TypeScript` · **748** stars · 01/12/2026
+`TypeScript` · **750** stars · 08/12/2026
 
 `ai` `github-actions` `github-pages` `llm` `rss` `rss-reader`
 
@@ -435,7 +435,7 @@ Trợ lý viết AI trên Next.js: tạo bài theo chủ đề/phong cách và t
 
 *Mô tả gốc:* A Next.js-based AI writing assistant supporting multiple LLM APIs (OpenAI, Claude, Gemini, etc.) with rich style customization features to help content creators improve quality and efficiency.
 
-`TypeScript` · **646** stars · 02/12/2026
+`TypeScript` · **647** stars · 08/12/2026
 
 `llm` `nextjs` `wechat` `writing-assistant` `writing-tool`
 
@@ -445,7 +445,7 @@ Mô phỏng chiến đấu xe tăng kiểu World of Tanks chạy trên trình du
 
 *Mô tả gốc:* A World of Tanks-style armored combat simulator built directly with Three.js and Vite: 311 vehicles, 33 destructible battlefields, and 15 modes, with plate-level armor, ballistics, modules, spotting, and physics. Play in your browser on desktop or mobile. Built end-to-end by a multi-agent Claude/Codex pipeline.
 
-`TypeScript` · **568** stars · 06/12/2026
+`TypeScript` · **571** stars · 07/12/2026
 
 `3d-game` `browser-game` `claude` `game` `gamedev` `javascript`
 
@@ -453,7 +453,7 @@ Mô phỏng chiến đấu xe tăng kiểu World of Tanks chạy trên trình du
 
 CLI sáng tác tiểu thuyết AI đa agent — Bản tiếng Việt của voocel/ainovel-cli
 
-`Go` · **543** stars · 05/12/2026
+`Go` · **544** stars · 07/12/2026
 
 ### [marv1nnnnn/rooroo](https://github.com/marv1nnnnn/rooroo)
 

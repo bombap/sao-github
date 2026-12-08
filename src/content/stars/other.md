@@ -1,7 +1,7 @@
 ---
 title: "Khác"
 description: "Repo không khớp các nhóm trên."
-publishDate: 2026-12-07
+publishDate: 2026-12-08
 language: vi
 category: "Khác"
 count: 57
@@ -21,7 +21,7 @@ Kho playlist IPTV công khai từ khắp nơi trên thế giới, chỉ gồm li
 
 *Mô tả gốc:* Collection of publicly available IPTV channels from all over the world
 
-`TypeScript` · **145,972** stars · 07/12/2026
+`TypeScript` · **146,096** stars · 08/12/2026
 
 `iptv` `m3u` `playlist` `streams` `tv`
 
@@ -31,7 +31,7 @@ Không gian làm việc all-in-one mã mở, ưu tiên local-first: gộp tài l
 
 *Mô tả gốc:* There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 
-`TypeScript` · **82,524** stars · 07/12/2026
+`TypeScript` · **82,592** stars · 08/12/2026
 
 `app` `crdt` `editor` `electron` `knowledge-base` `markdown`
 
@@ -41,7 +41,7 @@ Dự án giáo dục mô phỏng quỹ đầu tư với các agent AI đưa ra q
 
 *Mô tả gốc:* An AI Hedge Fund Team
 
-`Python` · **65,022** stars · 07/12/2026
+`Python` · **65,042** stars · 08/12/2026
 
 ### [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop)
 
@@ -49,7 +49,7 @@ Dự án giáo dục mô phỏng quỹ đầu tư với các agent AI đưa ra q
 
 *Mô tả gốc:* Pear 🍐 is extension for music player
 
-`TypeScript` · **34,191** stars · 07/12/2026
+`TypeScript` · **34,198** stars · 08/12/2026
 
 `desktop-app` `electron` `linux` `mac` `macosx` `music`
 
@@ -59,7 +59,7 @@ Nền tảng mã nguồn mở all-in-one cho quản lý dự án, chat, CRM, HRM
 
 *Mô tả gốc:* Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)
 
-`TypeScript` · **28,270** stars · 06/12/2026
+`TypeScript` · **28,281** stars · 08/12/2026
 
 `applicant-tracking-system` `chat-application` `crm` `crm-platform` `hrms` `human-resources`
 
@@ -67,7 +67,7 @@ Nền tảng mã nguồn mở all-in-one cho quản lý dự án, chat, CRM, HRM
 
 Elegant reading of real-time and hottest news
 
-`TypeScript` · **22,680** stars · 07/12/2026
+`TypeScript` · **22,690** stars · 08/12/2026
 
 `elegant` `news`
 
@@ -77,7 +77,7 @@ Mã nguồn ứng dụng Bluesky Social (React Native/TypeScript) cho web, iOS v
 
 *Mô tả gốc:* The Bluesky Social application for Web, iOS, and Android
 
-`TypeScript` · **18,427** stars · 06/12/2026
+`TypeScript` · **18,425** stars · 07/12/2026
 
 ### [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant)
 
@@ -85,7 +85,7 @@ Framework multi-agent tự lập kế hoạch, viết và kiểm thử phần m�
 
 *Mô tả gốc:* Autonomous multi-session AI coding
 
-`TypeScript` · **14,626** stars · 06/12/2026
+`TypeScript` · **14,629** stars · 08/12/2026
 
 ### [star-history/star-history](https://github.com/star-history/star-history)
 
@@ -93,7 +93,7 @@ Công cụ vẽ biểu đồ lịch sử star của repo GitHub theo thời gian
 
 *Mô tả gốc:* The de facto GitHub star history graph.
 
-`TypeScript` · **9,820** stars · 06/12/2026
+`TypeScript` · **9,828** stars · 08/12/2026
 
 `github` `github-star` `github-star-history` `github-trending` `graph` `history`
 
@@ -103,7 +103,7 @@ Thư viện schema nhỏ gọn, type-safe để validate và suy luận kiểu d
 
 *Mô tả gốc:* The modular and type safe schema library for validating structural data 🤖
 
-`TypeScript` · **9,198** stars · 06/12/2026
+`TypeScript` · **9,214** stars · 08/12/2026
 
 `bundle-size` `form-validation` `modular` `parsing` `runtime` `runtime-validation`
 
@@ -121,19 +121,19 @@ Helium là thư viện Python bọc Selenium, điều khiển Chrome/Firefox b�
 
 Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
 
-`TypeScript` · **8,050** stars · 06/12/2026
+`TypeScript` · **8,056** stars · 08/12/2026
 
 ### [Augani/openreel-video](https://github.com/Augani/openreel-video)
 
 OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks.
 
-`TypeScript` · **6,727** stars · 07/12/2026
+`TypeScript` · **6,736** stars · 08/12/2026
 
 ### [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor)
 
 Effort free video editing!
 
-`Nim` · **6,337** stars · 06/12/2026
+`Nim` · **6,357** stars · 08/12/2026
 
 `audio` `audio-editing` `audio-processing` `automatic` `nim` `video`
 
@@ -141,7 +141,7 @@ Effort free video editing!
 
 Chat Demo
 
-`TypeScript` · **5,678** stars · 06/12/2026
+`TypeScript` · **5,693** stars · 08/12/2026
 
 ### [OpenHealthForAll/open-health](https://github.com/OpenHealthForAll/open-health)
 
@@ -157,7 +157,7 @@ Trợ lý sức khỏe AI dùng dữ liệu cá nhân (xét nghiệm, khám, tri
 
 Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt
 
-`Python` · **3,759** stars · 06/12/2026
+`Python` · **3,767** stars · 08/12/2026
 
 `deep-learning` `on-device-ml` `real-time` `speech-synthesis` `text-to-speech` `tts`
 
@@ -199,7 +199,7 @@ Thư viện TypeScript chuyển file DOCX sang HTML, ưu tiên giữ ngữ nghĩ
 
 Kho mẫu và hướng dẫn tạo wrap tùy chỉnh cho hình 3D xe Tesla trong Paint Shop. Dùng khi muốn thiết kế skin riêng rồi tải lên xe qua app hoặc USB.
 
-`—` · **2,103** stars · 06/12/2026
+`—` · **2,107** stars · 08/12/2026
 
 ### [cubewhy/skid-homework](https://github.com/cubewhy/skid-homework)
 
@@ -207,7 +207,7 @@ Kho mẫu và hướng dẫn tạo wrap tùy chỉnh cho hình 3D xe Tesla trong
 
 *Mô tả gốc:* Ergonomically designed, AI-powered homework solver. | 符合人体工程学设计、人工智能驱动的作业助手 | 平庸者的苦工到此为止，这是来自外星的效率补丁 (by Gemini)
 
-`TypeScript` · **2,011** stars · 06/12/2026
+`TypeScript` · **2,017** stars · 07/12/2026
 
 `ai` `gemini` `homework` `homework-helper` `homework-solver` `self-learning`
 
@@ -233,13 +233,13 @@ Kho ví dụ, bài tập và thư viện mã nguồn mở cho khóa AI Hero, hư
 
 Hệ thống dịch giọng nói chạy hoàn toàn offline trên thiết bị, dùng Gemma 4/LiteRT-LM kèm giao diện web tối ưu màn hình nhỏ. Phù hợp Raspberry Pi 5 hoặc kiosk cầm tay cần micro, loa và dịch realtime không phụ thuộc mạng.
 
-`JavaScript` · **1,683** stars · 04/12/2026
+`JavaScript` · **1,686** stars · 07/12/2026
 
 ### [ashuoAI/SHUO-Canvas](https://github.com/ashuoAI/SHUO-Canvas)
 
 AI-CanvasPro
 
-`—` · **1,496** stars · 06/12/2026
+`—` · **1,498** stars · 07/12/2026
 
 ### [hylarucoder/ai-flavor-remover](https://github.com/hylarucoder/ai-flavor-remover)
 
@@ -263,7 +263,7 @@ Trợ lý tài chính mã nguồn mở: chat ngôn ngữ tự nhiên để tra d
 
 *Mô tả gốc:* The world's most powerful open-source financial AI assistant - Access institutional-grade financial data, run complex analyses, and create stunning visualizations, all through natural conversation.
 
-`TypeScript` · **921** stars · 03/12/2026
+`TypeScript` · **922** stars · 07/12/2026
 
 ### [SnowingFox/open-nof1.ai](https://github.com/SnowingFox/open-nof1.ai)
 
@@ -271,7 +271,7 @@ Bản mã nguồn mở mô phỏng Alpha Arena: benchmark AI giao dịch crypto 
 
 *Mô tả gốc:* A opensource AI trading platform in real market,
 
-`TypeScript` · **807** stars · 04/12/2026
+`TypeScript` · **808** stars · 07/12/2026
 
 ### [khaphanspace/gonhanh.org](https://github.com/khaphanspace/gonhanh.org)
 
@@ -321,7 +321,7 @@ CLI trích nội dung chính từ HTML hoặc URL ra markdown/JSON sạch. Dùng
 
 *Mô tả gốc:* Moved to the main defuddle repo. Command line utility to extract clean html, markdown and metadata from web pages.
 
-`JavaScript` · **507** stars · 04/12/2026 · **đã archive**
+`JavaScript` · **508** stars · 08/12/2026 · **đã archive**
 
 `defuddle` `extraction` `html` `markdown` `md`
 
@@ -347,13 +347,13 @@ Nền tảng quản lý sản phẩm mã mở, thay thế nhẹ cho Productboard
 
 3d assets api and mcp
 
-`TypeScript` · **353** stars · 04/12/2026
+`TypeScript` · **356** stars · 08/12/2026
 
 ### [ZeroLu/open-canvas](https://github.com/ZeroLu/open-canvas)
 
 本地运行、完全开源、BYOK的AI无限画布，支持生图生视频等工作流，LibTV和TapNow开源替代品
 
-`TypeScript` · **334** stars · 04/12/2026
+`TypeScript` · **333** stars · 07/12/2026
 
 ### [gorkem-bwl/animated-icons](https://github.com/gorkem-bwl/animated-icons)
 
@@ -367,7 +367,7 @@ Trợ lý nghiên cứu dùng LLM để gợi ý hướng đề tài, lập kế
 
 *Mô tả gốc:* ResearchGPT是一个智能研究助手，可以帮助研究人员分析文献、发现研究空白、设计实验和撰写论文。ResearchGPT is an intelligent research assistant that can help researchers analyze literature, find research gaps, design experiments, and write papers.
 
-`JavaScript` · **222** stars · 01/12/2026
+`JavaScript` · **220** stars · 07/12/2026
 
 ### [celerforge/freenote](https://github.com/celerforge/freenote)
 
