@@ -1,7 +1,7 @@
 ---
 title: "Học tập / Awesome list"
 description: "Cookbook, awesome list, handbook."
-publishDate: 2026-12-09
+publishDate: 2026-12-10
 language: vi
 category: "Học tập / Awesome list"
 count: 2
@@ -21,7 +21,7 @@ Danh sách chọn lọc plugin cộng đồng cho DeepSeek Harness (dsh), cài b
 
 *Mô tả gốc:* A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
 
-`JavaScript` · **26,422** stars · 09/12/2026
+`JavaScript` · **26,466** stars · 10/12/2026
 
 `awesome` `awesome-list` `deepseek-harness` `dsh` `dsh-plugin`
 
@@ -31,7 +31,7 @@ Bộ checklist 300+ mẹo bảo vệ đời sống số, kèm site lọc theo th
 
 *Mô tả gốc:* 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026
 
-`TypeScript` · **22,987** stars · 08/12/2026
+`TypeScript` · **22,999** stars · 10/12/2026
 
 `awesome` `awesome-list` `censorship` `checklist` `cybersecurity` `defense`
 

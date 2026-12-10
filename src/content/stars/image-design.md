@@ -1,7 +1,7 @@
 ---
 title: "Ảnh / Design / Motion"
 description: "Tạo ảnh, poster editorial, motion, design system."
-publishDate: 2026-12-09
+publishDate: 2026-12-10
 language: vi
 category: "Ảnh / Design / Motion"
 count: 19
@@ -21,7 +21,7 @@ Bảng trắng ảo kiểu vẽ tay, mã mở, hỗ trợ cộng tác realtime v
 
 *Mô tả gốc:* Virtual whiteboard for sketching hand-drawn like diagrams
 
-`TypeScript` · **137,137** stars · 09/12/2026
+`TypeScript` · **137,189** stars · 10/12/2026
 
 `canvas` `collaboration` `diagrams` `drawing` `hacktoberfest` `productivity`
 
@@ -29,19 +29,9 @@ Bảng trắng ảo kiểu vẽ tay, mã mở, hỗ trợ cộng tác realtime v
 
 Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.
 
-`TypeScript` · **51,782** stars · 09/12/2026
+`TypeScript` · **51,804** stars · 10/12/2026
 
 `canvas` `collaboration` `design` `diagram` `drawing` `infinite`
-
-### [datalab-to/marker](https://github.com/datalab-to/marker)
-
-Marker chuyển PDF, ảnh và nhiều định dạng văn bản khác sang markdown, JSON hay HTML, giữ bảng biểu, công thức và hình ảnh. Phù hợp khi cần số hóa tài liệu hàng loạt hoặc đưa nội dung vào pipeline xử lý tiếp.
-
-*Mô tả gốc:* Convert PDF to markdown + JSON quickly with high accuracy
-
-`Python` · **41,212** stars · 08/12/2026
-
-`deep-learning` `document-conversion` `document-parsing` `docx` `epub` `llm`
 
 ### [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
 
@@ -49,9 +39,19 @@ Nền tảng hỗ trợ khách hàng omnichannel tự host, gom chat web, email,
 
 *Mô tả gốc:* Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
 
-`Ruby` · **41,189** stars · 09/12/2026
+`Ruby` · **41,237** stars · 10/12/2026
 
 `actioncable` `chat-widget` `conversation` `customer-support` `dashboard` `design`
+
+### [datalab-to/marker](https://github.com/datalab-to/marker)
+
+Marker chuyển PDF, ảnh và nhiều định dạng văn bản khác sang markdown, JSON hay HTML, giữ bảng biểu, công thức và hình ảnh. Phù hợp khi cần số hóa tài liệu hàng loạt hoặc đưa nội dung vào pipeline xử lý tiếp.
+
+*Mô tả gốc:* Convert PDF to markdown + JSON quickly with high accuracy
+
+`Python` · **41,227** stars · 10/12/2026
+
+`deep-learning` `document-conversion` `document-parsing` `docx` `epub` `llm`
 
 ### [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
 
@@ -59,7 +59,7 @@ Nền tảng hỗ trợ khách hàng omnichannel tự host, gom chat web, email,
 
 *Mô tả gốc:* Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 
-`TypeScript` · **37,457** stars · 09/12/2026
+`TypeScript` · **37,480** stars · 10/12/2026
 
 `ai` `architecture-diagram` `claude-code` `deepseek-harness` `diagram-generator` `diagrams`
 
@@ -69,7 +69,7 @@ Nền tảng hỗ trợ khách hàng omnichannel tự host, gom chat web, email,
 
 *Mô tả gốc:* 一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️
 
-`Python` · **16,161** stars · 09/12/2026
+`Python` · **16,183** stars · 10/12/2026
 
 `ai-ppt-maker` `ai-slide-builder` `ai-slides` `editable-pptx` `llm` `nanobananapro`
 
@@ -79,7 +79,7 @@ Nền tảng hỗ trợ khách hàng omnichannel tự host, gom chat web, email,
 
 *Mô tả gốc:* Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!
 
-`TypeScript` · **10,871** stars · 09/12/2026
+`TypeScript` · **10,881** stars · 10/12/2026
 
 `alternative` `converter` `data-manipulation` `developer-tools` `devtools` `frontend`
 
@@ -89,7 +89,7 @@ Catalog mã nguồn mở các component UI tương tác (ThreeUI Community), xem
 
 *Mô tả gốc:* Open-source ThreeUI Community catalog with live interactive components and complete Community source.
 
-`HTML` · **7,678** stars · 09/12/2026
+`HTML` · **7,695** stars · 10/12/2026
 
 `react` `shaders` `threejs` `ui-components` `webgl`
 
@@ -97,7 +97,7 @@ Catalog mã nguồn mở các component UI tương tác (ThreeUI Community), xem
 
 Skill Codex biến một tấm ảnh thành layout dọc: giữ vùng ảnh gốc, thêm panel trừu tượng suy ra từ bố cục/màu, kèm tiêu đề tiếng Anh. Phù hợp làm tác phẩm biên tập cá nhân hoặc học tập, không phải filter hay vẽ lại ảnh.
 
-`—` · **6,200** stars · 08/12/2026
+`—` · **6,206** stars · 10/12/2026
 
 ### [501351981/vue-office](https://github.com/501351981/vue-office)
 
@@ -105,7 +105,7 @@ Bộ component Vue (hỗ trợ cả Vue 2/3 và dùng ngoài Vue) để xem trư
 
 *Mô tả gốc:* 支持word(.docx)、excel(.xlsx,.xls)、pdf、pptx等各类型office文件预览的vue组件集合，提供一站式office文件预览方案，支持vue2和3，也支持React等非Vue框架。Web-based pdf, excel, word, pptx preview library
 
-`JavaScript` · **5,759** stars · 09/12/2026
+`JavaScript` · **5,760** stars · 09/12/2026
 
 `docx` `docx-preview` `excel` `pdf` `pdf-preview` `pdf-viewer`
 
@@ -115,7 +115,7 @@ Bộ component Vue (hỗ trợ cả Vue 2/3 và dùng ngoài Vue) để xem trư
 
 *Mô tả gốc:* 🎨 Turn your roughest sketches into stunning 3D worlds by vibe drawing
 
-`TypeScript` · **2,126** stars · 03/12/2026
+`TypeScript` · **2,127** stars · 10/12/2026
 
 ### [morsoli/aimangastudio](https://github.com/morsoli/aimangastudio)
 
@@ -123,13 +123,13 @@ Công cụ AI làm manga từ kịch bản, phân vai/phong cách, phân cảnh 
 
 *Mô tả gốc:* 一个利用 AI 制作漫画的工具，支持脚本创作、分镜设计和角色风格控制。访问地址：https://aimangastudio.liduos.com/
 
-`TypeScript` · **1,514** stars · 08/12/2026
+`TypeScript` · **1,516** stars · 10/12/2026
 
 ### [Swayingleaves/novanova-studio](https://github.com/Swayingleaves/novanova-studio)
 
 [NovaNova Studio] 一个 Agent 驱动的集 AI图片生成、AI视频生成、无限画布、自定义模型 API 、AI漫剧、AI短剧、小说解析剧本、小说转短剧、3D导演台、用户管理、积分管理于一体的全流程开源平台
 
-`Java` · **1,061** stars · 08/12/2026
+`Java` · **1,070** stars · 10/12/2026
 
 `agent` `agentscope-java` `image-generation-ai` `infinite-canvas` `open-source` `springboot`
 
