@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-10
+publishDate: 2026-12-11
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11
@@ -29,7 +29,7 @@ Bot MEV sandwich viết bằng Rust/Huff, mô phỏng và gửi sandwich Uniswap
 
 *Mô tả gốc:* Implementation of a competitive v2/v3 multi-meat MEV sandwich bot written using Rust and Huff.
 
-`Rust` · **867** stars · 08/12/2026 · **đã archive**
+`Rust` · **866** stars · 10/12/2026 · **đã archive**
 
 `evm` `huff` `mev` `rust` `sandwich`
 

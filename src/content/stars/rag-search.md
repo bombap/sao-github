@@ -1,7 +1,7 @@
 ---
 title: "RAG / Search / Data"
 description: "RAG, crawl, research, đọc tài liệu."
-publishDate: 2026-12-10
+publishDate: 2026-12-11
 language: vi
 category: "RAG / Search / Data"
 count: 39
@@ -21,7 +21,7 @@ API/open source để tìm kiếm, crawl và scrape web thành Markdown hoặc J
 
 *Mô tả gốc:* Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
-`TypeScript` · **218,788** stars · 10/12/2026
+`TypeScript` · **219,208** stars · 11/12/2026
 
 `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler`
 
@@ -31,7 +31,7 @@ Langflow là nền tảng kéo-thả để thiết kế, thử và triển khai 
 
 *Mô tả gốc:* Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 
-`Python` · **157,190** stars · 10/12/2026
+`Python` · **157,231** stars · 11/12/2026
 
 `agents` `chatgpt` `generative-ai` `large-language-models` `multiagent` `react-flow`
 
@@ -41,7 +41,7 @@ Engine RAG mã nguồn mở kết hợp retrieval với agent để dựng lớp
 
 *Mô tả gốc:* RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
-`Go` · **95,390** stars · 10/12/2026
+`Go` · **95,438** stars · 11/12/2026
 
 `agent-harness` `agent-native-database` `agentic-ai` `agentic-retrieval` `agentic-search` `ai`
 
@@ -49,7 +49,7 @@ Engine RAG mã nguồn mở kết hợp retrieval với agent để dựng lớp
 
 Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 
-`Python` · **88,726** stars · 10/12/2026
+`Python` · **88,849** stars · 11/12/2026
 
 `ai` `ai-agents` `crawl4ai-cloud` `crawler` `data-extraction` `llm`
 
@@ -59,7 +59,7 @@ Lớp bộ nhớ phổ quát cho agent AI, trích xuất và truy hồi sự ki�
 
 *Mô tả gốc:* The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
 
-`Python` · **70,285** stars · 10/12/2026
+`Python` · **70,345** stars · 11/12/2026
 
 `agentic-memory` `agentic-memory-system` `agents` `ai` `ai-agents` `chatgpt`
 
@@ -69,7 +69,7 @@ Appwrite là nền tảng backend mã nguồn mở gộp auth, database, storage
 
 *Mô tả gốc:* The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 
-`TypeScript` · **58,903** stars · 10/12/2026
+`TypeScript` · **58,921** stars · 11/12/2026
 
 `android` `appwrite` `backend` `backend-as-a-service` `docker` `firebase`
 
@@ -79,7 +79,7 @@ Máy tính internet mã nguồn mở, tự host được, gom ứng dụng làm 
 
 *Mô tả gốc:* 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
 
-`TypeScript` · **44,350** stars · 10/12/2026
+`TypeScript` · **44,355** stars · 11/12/2026
 
 `cloud` `cloud-os` `cloud-storage` `desktop` `desktop-environment` `dropbox`
 
@@ -89,7 +89,7 @@ Framework WebUI chuyển đổi/huấn luyện giọng nói dựa trên truy xu�
 
 *Mô tả gốc:* Easily train a good VC model with voice data <= 10 mins!
 
-`Python` · **39,552** stars · 10/12/2026
+`Python` · **39,568** stars · 11/12/2026
 
 `audio-analysis` `change` `conversational-ai` `conversion` `converter` `retrieval-model`
 
@@ -99,7 +99,7 @@ Công cụ dịch PDF khoa học giữ layout, công thức, biểu đồ và ch
 
 *Mô tả gốc:* [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero
 
-`Python` · **38,957** stars · 10/12/2026
+`Python` · **38,980** stars · 11/12/2026
 
 `chinese` `document` `edit` `english` `japanese` `korean`
 
@@ -109,7 +109,7 @@ Vane là máy trả lời AI chạy trên máy của bạn, kết hợp tìm ki�
 
 *Mô tả gốc:* Vane is an AI-powered answering engine.
 
-`TypeScript` · **38,475** stars · 10/12/2026
+`TypeScript` · **38,487** stars · 11/12/2026
 
 `ai-agents` `ai-search-engine` `answering-engine` `artificial-intelligence` `llm` `machine-learning`
 
@@ -117,9 +117,9 @@ Vane là máy trả lời AI chạy trên máy của bạn, kết hợp tìm ki�
 
 Không gian làm việc để thiết kế, triển khai và theo dõi AI agent cùng workflow, tích hợp LLM và hàng nghìn dịch vụ. Phù hợp khi muốn dựng agent trực quan hoặc bằng code, quản lý file/knowledge và tự host hoặc dùng bản cloud.
 
-*Mô tả gốc:* Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.
+*Mô tả gốc:* Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.
 
-`TypeScript` · **30,296** stars · 10/12/2026
+`TypeScript` · **30,305** stars · 11/12/2026
 
 `agent-workflow` `agentic-workflow` `agents` `ai` `aiagents` `anthropic`
 
@@ -129,7 +129,7 @@ Framework dựng giao diện kéo-thả để soạn HTML/CSS cho trang web, ema
 
 *Mô tả gốc:* Free and Open source Web Builder Framework. Next generation tool for building templates without coding
 
-`TypeScript` · **26,508** stars · 09/12/2026
+`TypeScript` · **26,507** stars · 11/12/2026
 
 `drag-and-drop` `framework` `no-code` `nocode` `page-builder` `site-builder`
 
@@ -139,7 +139,7 @@ Giao diện RAG mã nguồn mở để hỏi đáp trên tài liệu của bạn
 
 *Mô tả gốc:* An open-source RAG-based tool for chatting with your documents.
 
-`Python` · **25,954** stars · 10/12/2026
+`Python` · **25,957** stars · 11/12/2026
 
 `chatbot` `llms` `open-source` `rag`
 
@@ -149,7 +149,7 @@ Kho hơn 50 tutorial Jupyter về xây dựng GenAI agent, từ chatbot đơn gi
 
 *Mô tả gốc:* 50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.
 
-`Jupyter Notebook` · **25,246** stars · 10/12/2026
+`Jupyter Notebook` · **25,255** stars · 11/12/2026
 
 `agentic-ai` `agents` `ai` `ai-agents` `autonomous-agents` `genai`
 
@@ -159,7 +159,7 @@ Thư viện Rust (kèm CLI, Node, Python, WASM) chuyển Word, PowerPoint, Excel
 
 *Mô tả gốc:* Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.
 
-`Rust` · **23,940** stars · 10/12/2026
+`Rust` · **23,947** stars · 11/12/2026
 
 ### [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT)
 
@@ -167,7 +167,7 @@ Trợ lý AI agentic mã nguồn mở kết nối database, CSV/Excel và kho tr
 
 *Mô tả gốc:* Open-Source Product for Controlled Data Agents
 
-`Python` · **20,399** stars · 10/12/2026
+`Python` · **20,405** stars · 11/12/2026
 
 `agents` `bgi` `database` `deepseek` `gpt` `gpt-4`
 
@@ -177,7 +177,7 @@ Agent nghiên cứu sâu tối giản: lặp tìm kiếm, crawl web và dùng LL
 
 *Mô tả gốc:* An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.
 
-`TypeScript` · **19,982** stars · 10/12/2026
+`TypeScript` · **19,984** stars · 11/12/2026
 
 `agent` `ai` `gpt` `o3-mini` `research`
 
@@ -187,7 +187,7 @@ Nền tảng no-code mã nguồn mở để scrape, crawl và trích xuất dữ
 
 *Mô tả gốc:* Turn any website into a structured API. Extract, automate, search and monitor the web.
 
-`TypeScript` · **18,648** stars · 10/12/2026
+`TypeScript` · **18,648** stars · 11/12/2026
 
 `agents` `api` `automation` `browser-automation` `crawler` `crawling`
 
@@ -197,7 +197,7 @@ Client sao lưu mã nguồn mở (C#) tạo bản backup mã hóa AES, increment
 
 *Mô tả gốc:* Store securely encrypted backups in the cloud!
 
-`C#` · **15,260** stars · 10/12/2026
+`C#` · **15,267** stars · 11/12/2026
 
 `backup` `c-sharp` `client-only-backup` `cloud-backup` `cloud-storage-services` `duplicati`
 
@@ -217,7 +217,7 @@ Trình soạn thảo kéo-thả mã nguồn mở cho React, gắn component tự
 
 *Mô tả gốc:* The visual editor for React.
 
-`TypeScript` · **13,846** stars · 09/12/2026
+`TypeScript` · **13,850** stars · 11/12/2026
 
 `ai` `builder` `drag-and-drop` `draganddrop` `no-code` `nocode`
 
@@ -227,7 +227,7 @@ App Markdown local-first: ghi nhanh ý rời (chữ, giọng, ảnh, link) rồi
 
 *Mô tả gốc:* Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
 
-`TypeScript` · **13,114** stars · 10/12/2026
+`TypeScript` · **13,117** stars · 11/12/2026
 
 `agent` `ai-notes` `knowledge-base` `knowledge-management` `llm` `local-first`
 
@@ -237,19 +237,9 @@ Công cụ tìm kiếm nghiên cứu dùng AI agent: phân rã câu hỏi, truy 
 
 *Mô tả gốc:* Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet and cites it too. Powered by Vercel AI SDK!
 
-`TypeScript` · **11,983** stars · 10/12/2026
+`TypeScript` · **11,985** stars · 11/12/2026
 
 `ai-search-engine` `minimalistic-ai-search-engine` `scira` `scira-ai` `search-engine`
-
-### [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent)
-
-Nền tảng TypeScript mã nguồn mở để xây dựng agent AI có bộ nhớ, công cụ, RAG, workflow và hệ multi-agent có supervisor, kèm console quan sát và vận hành. Dùng khi cần viết agent kiểm soát bằng code rồi đưa lên môi trường production với khả năng theo dõi và triển khai.
-
-*Mô tả gốc:* AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework
-
-`TypeScript` · **11,105** stars · 10/12/2026
-
-`agents` `ai` `ai-agents` `ai-agents-framework` `aiagentframework` `chatbots`
 
 ### [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)
 
@@ -257,9 +247,19 @@ Tổng hợp case, bài viết và tài nguyên về kiếm thêm thu nhập nh�
 
 *Mô tả gốc:* ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
 
-`CSS` · **10,254** stars · 10/12/2026
+`CSS` · **11,684** stars · 11/12/2026
 
 `awesome` `jobleap`
+
+### [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent)
+
+Nền tảng TypeScript mã nguồn mở để xây dựng agent AI có bộ nhớ, công cụ, RAG, workflow và hệ multi-agent có supervisor, kèm console quan sát và vận hành. Dùng khi cần viết agent kiểm soát bằng code rồi đưa lên môi trường production với khả năng theo dõi và triển khai.
+
+*Mô tả gốc:* AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework
+
+`TypeScript` · **11,120** stars · 11/12/2026
+
+`agents` `ai` `ai-agents` `ai-agents-framework` `aiagentframework` `chatbots`
 
 ### [mishushakov/llm-scraper](https://github.com/mishushakov/llm-scraper)
 
@@ -267,7 +267,7 @@ Thư viện TypeScript dùng LLM và Playwright để bóc dữ liệu có cấu
 
 *Mô tả gốc:* Turn any webpage into structured data using LLMs
 
-`TypeScript` · **6,973** stars · 09/12/2026
+`TypeScript` · **6,974** stars · 11/12/2026
 
 `ai` `artificial-intelligence` `browser` `browser-automation` `gpt` `gpt-4`
 
@@ -275,7 +275,7 @@ Thư viện TypeScript dùng LLM và Playwright để bóc dữ liệu có cấu
 
 🔍 An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT)
 
-`JavaScript` · **6,949** stars · 08/12/2026
+`JavaScript` · **6,949** stars · 11/12/2026
 
 `ai-search-engine` `gpt` `llm` `llms` `multi-agent-systems` `perplexity-ai`
 
@@ -285,7 +285,7 @@ Template Next.js mã nguồn mở để tạo ứng dụng kiểu Claude Artifac
 
 *Mô tả gốc:* Open-source Next.js template for building apps that are fully generated by AI. By E2B.
 
-`TypeScript` · **6,421** stars · 09/12/2026
+`TypeScript` · **6,423** stars · 11/12/2026
 
 `ai` `ai-code-generation` `anthropic` `claude` `claude-ai` `code-interpreter`
 
@@ -295,7 +295,7 @@ Bản open-source mô phỏng Deep Research của OpenAI: kết hợp Firecrawl 
 
 *Mô tả gốc:* An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl
 
-`TypeScript` · **6,312** stars · 10/12/2026
+`TypeScript` · **6,311** stars · 11/12/2026
 
 ### [ragapp/ragapp](https://github.com/ragapp/ragapp)
 
@@ -303,7 +303,7 @@ Bản open-source mô phỏng Deep Research của OpenAI: kết hợp Firecrawl 
 
 *Mô tả gốc:* The easiest way to use Agentic RAG in any enterprise
 
-`TypeScript` · **4,434** stars · 10/12/2026 · **đã archive**
+`TypeScript` · **4,433** stars · 11/12/2026 · **đã archive**
 
 `agentic` `agents` `ai` `docker` `llamaindex` `rag`
 
@@ -313,7 +313,7 @@ Hệ thống bộ nhớ dài hạn theo hồ sơ và timeline sự kiện ngư�
 
 *Mô tả gốc:* User Profile-Based Long-Term Memory for AI Chatbot Applications.
 
-`Python` · **2,970** stars · 09/12/2026
+`Python` · **2,973** stars · 11/12/2026
 
 `ai-companion` `ai-memory` `chatgpt` `llm-application` `llm-memory` `long-term-memory`
 
