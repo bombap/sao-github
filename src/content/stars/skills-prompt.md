@@ -1,7 +1,7 @@
 ---
 title: "Agent Skills / Prompt"
 description: "Skill, prompt, harness, anti-slop, viết tiếng người."
-publishDate: 2026-12-11
+publishDate: 2026-12-12
 language: vi
 category: "Agent Skills / Prompt"
 count: 54
@@ -19,7 +19,7 @@ Skill, prompt, harness, anti-slop, viết tiếng người.
 
 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
-`TypeScript` · **496,150** stars · 11/12/2026
+`TypeScript` · **496,970** stars · 12/12/2026
 
 `agent-skills` `ai` `android` `claude-code` `cli` `cpp`
 
@@ -29,7 +29,7 @@ Thư viện prompt mã nguồn mở lớn cho ChatGPT, Claude, Gemini và các m
 
 *Mô tả gốc:* f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 
-`MDX` · **179,826** stars · 11/12/2026
+`MDX` · **179,883** stars · 12/12/2026
 
 `ai` `artificial-intelligence` `awesome-list` `chatgpt` `chatgpt-prompts` `claude`
 
@@ -39,7 +39,7 @@ Dify là nền tảng open-source làm app LLM với workflow trực quan, RAG, 
 
 *Mô tả gốc:* Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 
-`Python` · **162,831** stars · 11/12/2026
+`Python` · **162,886** stars · 12/12/2026
 
 `agent` `agentic-ai` `agentic-framework` `agentic-workflow` `ai` `automation`
 
@@ -49,7 +49,7 @@ Bộ công cụ mã nguồn mở cho quy trình phát triển theo đặc tả t
 
 *Mô tả gốc:* 💫 Toolkit to help you get started with SDD or any other process!
 
-`Python` · **155,055** stars · 11/12/2026
+`Python` · **155,266** stars · 12/12/2026
 
 `ai` `copilot` `development` `engineering` `prd` `spec`
 
@@ -59,7 +59,7 @@ Bộ sưu tập hơn 100 agent AI, skill cho coding agent và ứng dụng RAG m
 
 *Mô tả gốc:* 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 
-`Python` · **147,607** stars · 11/12/2026
+`Python` · **147,688** stars · 12/12/2026
 
 `agents` `llms` `python` `rag`
 
@@ -69,7 +69,7 @@ Kho lưu system prompt và cấu hình model của nhiều công cụ AI coding.
 
 *Mô tả gốc:* FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 
-`—` · **145,126** stars · 11/12/2026
+`—` · **145,137** stars · 12/12/2026
 
 `ai` `bolt` `cluely` `copilot` `cursor` `cursorai`
 
@@ -79,7 +79,7 @@ Bộ skill cho agent AI giúp giao diện sinh ra có layout, typography và chu
 
 *Mô tả gốc:* Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
-`JavaScript` · **128,127** stars · 11/12/2026
+`JavaScript` · **128,501** stars · 12/12/2026
 
 `agent-skills` `ai-agents` `anti-slop` `claude-code` `codex` `cursor`
 
@@ -89,7 +89,7 @@ Bộ skill và lệnh thiết kế cho agent AI, kèm quy tắc kiểm tra giao 
 
 *Mô tả gốc:* The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
-`Rust` · **125,185** stars · 11/12/2026
+`Rust` · **125,583** stars · 12/12/2026
 
 `agent-skills` `ai` `anti-slop` `design` `slop`
 
@@ -99,7 +99,7 @@ Nền tảng mã nguồn mở điều phối nhiều AI agent như một tổ ch
 
 *Mô tả gốc:* The open-source app everyone uses to manage agents at work
 
-`TypeScript` · **121,031** stars · 11/12/2026
+`TypeScript` · **121,228** stars · 12/12/2026
 
 `acpx` `agent-orchestration` `agent-skills` `agentic-ai` `ai-agents` `ai-engineering`
 
@@ -107,7 +107,7 @@ Nền tảng mã nguồn mở điều phối nhiều AI agent như một tổ ch
 
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
-`JavaScript` · **107,681** stars · 11/12/2026
+`JavaScript` · **108,276** stars · 12/12/2026
 
 `agent-skills` `ai-agents` `architecture-diagram` `claude-code` `claude-skills` `code-analysis`
 
@@ -117,7 +117,7 @@ Skill thiết kế chống “AI slop” cho Claude Code, Cursor và Codex: ch�
 
 *Mô tả gốc:* Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
-`CSS` · **69,356** stars · 11/12/2026
+`CSS` · **69,602** stars · 12/12/2026
 
 ### [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
@@ -125,7 +125,7 @@ Bộ skill marketing cho AI coding agent (Claude Code, Cursor, Codex…): tối 
 
 *Mô tả gốc:* Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
-`JavaScript` · **65,706** stars · 11/12/2026
+`JavaScript` · **65,873** stars · 12/12/2026
 
 `agent-skills` `ai-agents` `ai-seo` `claude` `claude-code` `claude-code-plugin`
 
@@ -133,7 +133,7 @@ Bộ skill marketing cho AI coding agent (Claude Code, Cursor, Codex…): tối 
 
 Skills for Designers and Engineers.
 
-`Markdown` · **64,611** stars · 11/12/2026
+`Markdown` · **64,837** stars · 12/12/2026
 
 `agent-skills` `animation` `claude-code` `codex` `cursor` `design-engineering`
 
@@ -141,7 +141,7 @@ Skills for Designers and Engineers.
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
 
-`TypeScript` · **48,096** stars · 11/12/2026
+`TypeScript` · **48,123** stars · 12/12/2026
 
 `agentic-ai` `ai` `ai-agents` `anthropic` `artificial-intelligence` `claude`
 
@@ -151,7 +151,7 @@ Gói định tuyến kỹ năng cho agent AI khi gặp APK, binary, JS hay mục
 
 *Mô tả gốc:* Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端
 
-`PowerShell` · **46,094** stars · 11/12/2026
+`PowerShell` · **46,131** stars · 12/12/2026
 
 ### [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
 
@@ -159,7 +159,7 @@ Biến một phiên Claude Code thành studio làm game với hàng chục agent
 
 *Mô tả gốc:* Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 
-`Shell` · **42,893** stars · 11/12/2026
+`Shell` · **42,981** stars · 12/12/2026
 
 `ai-agents` `ai-assisted-development` `anthropic` `claude` `claude-code` `game-design`
 
@@ -169,7 +169,7 @@ Thư viện prompt và template công nghiệp cho GPT-Image-2, kèm hàng trăm
 
 *Mô tả gốc:* Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
 
-`JavaScript` · **36,583** stars · 11/12/2026
+`JavaScript` · **36,611** stars · 12/12/2026
 
 `agents` `ai-image-generation` `chatgpt` `dsh-plugin` `gpt-image-2` `image-prompts`
 
@@ -179,7 +179,7 @@ Skill thiết kế chạy bằng HTML thuần cho Claude Code và các agent tư
 
 *Mô tả gốc:* Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
 
-`HTML` · **32,102** stars · 11/12/2026
+`HTML` · **32,148** stars · 12/12/2026
 
 `agent-skills` `ai-design` `animation` `claude-code` `claude-code-skills` `claude-skills`
 
@@ -187,7 +187,7 @@ Skill thiết kế chạy bằng HTML thuần cho Claude Code và các agent tư
 
 An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 
-`JavaScript` · **31,168** stars · 11/12/2026
+`JavaScript` · **31,271** stars · 12/12/2026
 
 `agent-skill` `open-source` `svg` `vizualization`
 
@@ -197,7 +197,7 @@ Hệ thống quản lý task cho quy trình dev nhờ AI, tích hợp Cursor/Cla
 
 *Mô tả gốc:* An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
 
-`JavaScript` · **28,615** stars · 11/12/2026
+`JavaScript` · **28,617** stars · 11/12/2026
 
 `ai` `cursor` `cursor-ai` `cursorai` `lovable` `lovable-dev`
 
@@ -207,7 +207,7 @@ CLI và thư viện đánh giá prompt, agent, RAG đồng thời red-team ứng
 
 *Mô tả gốc:* Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.
 
-`TypeScript` · **28,261** stars · 11/12/2026
+`TypeScript` · **28,287** stars · 12/12/2026
 
 `ci` `ci-cd` `cicd` `evaluation` `evaluation-framework` `llm`
 
@@ -215,7 +215,7 @@ CLI và thư viện đánh giá prompt, agent, RAG đồng thời red-team ứng
 
 GPT-Image-2 API and Prompts
 
-`Python` · **17,468** stars · 11/12/2026
+`Python` · **17,472** stars · 12/12/2026
 
 `ai-art` `api` `awesome-list` `awesome-lists` `chatgpt` `creative-tools`
 
@@ -225,7 +225,7 @@ Boilerplate SaaS mã nguồn mở trên Wasp (React/Node/Prisma) kèm auth, than
 
 *Mô tả gốc:* A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.
 
-`MDX` · **16,575** stars · 11/12/2026
+`MDX` · **16,580** stars · 12/12/2026
 
 `ai` `authentication` `aws-s3` `boilerplate` `chatgpt` `full-stack`
 
@@ -235,7 +235,7 @@ Công cụ quét code React để bắt lỗi state/effect, perf, a11y, bảo m�
 
 *Mô tả gốc:* Your agent writes bad React. This catches it
 
-`TypeScript` · **15,306** stars · 11/12/2026
+`TypeScript` · **15,308** stars · 12/12/2026
 
 `agents` `code-review` `doctor` `react` `skill`
 
@@ -245,7 +245,7 @@ Nền tảng xây và triển khai chatbot/trợ lý LLM kèm hub tích hợp, C
 
 *Mô tả gốc:* The open-source hub to build & deploy GPT/LLM Agents ⚡️
 
-`TypeScript` · **15,023** stars · 11/12/2026
+`TypeScript` · **15,022** stars · 12/12/2026
 
 `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt`
 
@@ -255,7 +255,7 @@ Công cụ chắt lọc sách (và nội dung dài) thành bộ skill AI có th�
 
 *Mô tả gốc:* 把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）
 
-`Python` · **13,707** stars · 11/12/2026
+`Python` · **13,720** stars · 12/12/2026
 
 `agent-workflows` `ai-skills` `automation` `book-to-skill` `knowledge-distillation` `prompt-engineering`
 
@@ -265,13 +265,13 @@ Skill cho coding agent tạo landing page 3D kiểu camera bay liên tục theo 
 
 *Mô tả gốc:* A skill that turn any brand into a scrollable 3D world landing page
 
-`JavaScript` · **11,786** stars · 11/12/2026
+`JavaScript` · **11,804** stars · 12/12/2026
 
 ### [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 
 Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
 
-`TypeScript` · **11,048** stars · 11/12/2026
+`TypeScript` · **11,059** stars · 12/12/2026
 
 `agent` `browser-use` `dsh-plugin`
 
@@ -279,7 +279,7 @@ Let AI agents use your real, logged-in browser without interrupting your work. C
 
 A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.
 
-`TypeScript` · **8,106** stars · 11/12/2026
+`TypeScript` · **8,142** stars · 12/12/2026
 
 ### [LiamGvchi/gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster)
 
@@ -287,7 +287,7 @@ Skill Codex biến chủ đề, câu chữ hay ảnh tham chiếu thành poster 
 
 *Mô tả gốc:* Codex skill for generating quiet minimal zine-style editorial poster prompts and images.
 
-`—` · **7,608** stars · 11/12/2026
+`—` · **7,608** stars · 12/12/2026
 
 ### [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill)
 
@@ -295,7 +295,7 @@ Skill cho AI agent để tạo linh vật IP kiểu neo-skeuomorphic: hình bón
 
 *Mô tả gốc:* A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.
 
-`—` · **6,865** stars · 11/12/2026
+`—` · **6,866** stars · 12/12/2026
 
 `codex` `codex-skill` `image-generation` `logo-design` `mascot-design`
 
@@ -305,7 +305,7 @@ Skill chuyển phụ đề SRT thành video whiteboard vẽ tay theo thứ tự 
 
 *Mô tả gốc:* 将 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 skill：mask 分区遮罩编排 + stream 连续笔迹（ink→color）。
 
-`Python` · **6,117** stars · 11/12/2026
+`Python` · **6,126** stars · 12/12/2026
 
 `ai-skill` `hand-drawn` `opencv` `python` `srt` `subtitle`
 
@@ -323,7 +323,7 @@ Bộ quy tắc và script kiểm tra giúp bài tiếng Trung do AI viết bớt
 
 *Mô tả gốc:* 让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。
 
-`Python` · **4,942** stars · 11/12/2026
+`Python` · **4,954** stars · 12/12/2026
 
 `agent-skills` `chinese-writing` `creative-writing` `writing-skill`
 
@@ -333,13 +333,13 @@ Bộ CLI và kỹ năng bổ sung cho agent AI trong Cursor: tìm kiếm web, du
 
 *Mô tả gốc:* Give Cursor Agent an AI Team and Advanced Skills
 
-`TypeScript` · **4,813** stars · 11/12/2026
+`TypeScript` · **4,814** stars · 11/12/2026
 
 ### [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen)
 
 Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill.
 
-`Python` · **4,630** stars · 11/12/2026
+`Python` · **4,640** stars · 12/12/2026
 
 `2d-game` `ai-tools` `claude-code` `codex` `game-dev` `gamedev`
 
@@ -347,7 +347,7 @@ Generate clean 2D game sprites & animation atlases — component-row pipeline: s
 
 De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).
 
-`Python` · **4,081** stars · 11/12/2026
+`Python` · **4,087** stars · 12/12/2026
 
 `agent-skills` `ai-writing` `antigravity` `claude-code` `codex` `developer-tools`
 
@@ -355,7 +355,7 @@ De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CL
 
 Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
 
-`Python` · **3,656** stars · 11/12/2026
+`Python` · **3,691** stars · 12/12/2026
 
 ### [ibelick/prompt-kit](https://github.com/ibelick/prompt-kit)
 
@@ -363,7 +363,7 @@ Bộ component UI dựng trên shadcn/ui dành cho ứng dụng AI: chat, agent,
 
 *Mô tả gốc:* Core building blocks for AI apps.  High-quality, accessible, and customizable components for AI interfaces.
 
-`TypeScript` · **3,207** stars · 11/12/2026
+`TypeScript` · **3,211** stars · 12/12/2026
 
 `ai` `components` `nextjs` `react` `shadcn` `shadcn-ui`
 
@@ -371,7 +371,7 @@ Bộ component UI dựng trên shadcn/ui dành cho ứng dụng AI: chat, agent,
 
 Claude Code skill：把内容套进内置手绘画风配方,产出可直接复制的生图提示词。内置儿童涂色/极简线条/蜡笔童涂/吉卜力/小豆人涂鸦 5 种已验证画风。
 
-`Python` · **2,791** stars · 10/12/2026
+`Python` · **2,792** stars · 11/12/2026
 
 ### [ibelick/zola](https://github.com/ibelick/zola)
 
@@ -387,7 +387,7 @@ Giao diện chat mã nguồn mở, tự host, hỗ trợ nhiều model đám mâ
 
 The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev
 
-`JavaScript` · **1,135** stars · 11/12/2026
+`JavaScript` · **1,137** stars · 12/12/2026
 
 `agent-skills` `ai-design` `claude-code` `claude-skill` `claude-skills` `coding-agent`
 
@@ -397,7 +397,7 @@ Bộ rules/prompt tùy chỉnh theo Agile cho Cursor, Cline và RooCode, có mod
 
 *Mô tả gốc:* If using CLINE/RooCode/Cursor/Windsurf Setup these rules. Usable for newbies riding AI wave and experienced folks both . Combines: (1) Memory,(2) Reasoning into subtasks (3) Prompts for best practices.
 
-`—` · **1,054** stars · 10/12/2026
+`—` · **1,055** stars · 11/12/2026
 
 ### [wenyuanw/quick-prompt](https://github.com/wenyuanw/quick-prompt)
 
@@ -413,7 +413,7 @@ Tiện ích trình duyệt quản lý kho prompt và chèn nhanh vào mọi ô n
 
 Skills for Film and Television Creation Agents|31 个影视创作评估策划Agent Skills｜AI影视自动化工作流｜竖屏短剧长剧IP改编｜情节题材提炼｜剧本小说IP创作策划评估｜人物小传｜拉片人物剧集故事五元素分析｜大纲生成｜
 
-`Python` · **546** stars · 10/12/2026
+`Python` · **548** stars · 12/12/2026
 
 `agents` `ai` `skills`
 
@@ -423,7 +423,7 @@ Skill AI chỉ lo chọn đề và viết tiêu đề WeChat theo công thức t
 
 *Mô tả gốc:* 从100 多篇爆款 AI 公众号文章中蒸馏出的 7 个爆款选题公式和 Skill。
 
-`—` · **295** stars · 11/12/2026
+`—` · **294** stars · 11/12/2026
 
 ### [wyuzhi/qisi-video-remix](https://github.com/wyuzhi/qisi-video-remix)
 
@@ -437,7 +437,7 @@ Bộ skill cho AI agent về phát triển Solana: DeFi, hạ tầng, bảo mậ
 
 *Mô tả gốc:* a public marketplace of all solana-related skills for agents to learn from!
 
-`TypeScript` · **131** stars · 08/12/2026
+`TypeScript` · **132** stars · 11/12/2026
 
 `claude-code` `claude-skills` `claudecode` `skills` `solana`
 
