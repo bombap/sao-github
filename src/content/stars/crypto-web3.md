@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-13
+publishDate: 2026-12-14
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11
@@ -57,7 +57,7 @@ Backend Node và frontend mẫu tích hợp API lịch sử giao dịch Solana c
 
 *Mô tả gốc:* Solana Trades API
 
-`TypeScript` · **167** stars · 11/12/2026
+`TypeScript` · **166** stars · 14/12/2026
 
 `api` `holders` `launchlab` `markets` `meteora` `pools`
 
