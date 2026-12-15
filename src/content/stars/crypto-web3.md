@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-14
+publishDate: 2026-12-15
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11
@@ -67,6 +67,12 @@ Mẫu hợp đồng Jetton (token chuẩn TON) viết bằng Tact, kèm lưu ý 
 
 `TypeScript` · **116** stars · 03/12/2026
 
+### [modengsir/blender-video-workflows](https://github.com/modengsir/blender-video-workflows)
+
+两套 Codex + Blender 工作流：参考视频复刻与原创白模动画 → 提示词 → AI 视频生成
+
+`—` · **114** stars · 14/12/2026
+
 ### [cxcx-ai/solana-dex-parser](https://github.com/cxcx-ai/solana-dex-parser)
 
 Thư viện TypeScript parse giao dịch swap trên các DEX Solana như Jupiter, Raydium, Meteora. Dùng khi cần trích trade, thanh khoản, transfer từ transaction hoặc block.
@@ -74,12 +80,6 @@ Thư viện TypeScript parse giao dịch swap trên các DEX Solana như Jupiter
 *Mô tả gốc:* Solana Dex Transaction Parser. A TypeScript library for parsing Solana DEX swap transactions. Supports multiple DEX protocols including Jupiter, Raydium, Meteora, PumpFun, and Moonshot.
 
 `TypeScript` · **114** stars · 02/09/2026
-
-### [modengsir/blender-video-workflows](https://github.com/modengsir/blender-video-workflows)
-
-两套 Codex + Blender 工作流：参考视频复刻与原创白模动画 → 提示词 → AI 视频生成
-
-`—` · **113** stars · 12/12/2026
 
 ### [tetsuroba/uniswap-universal-decoder](https://github.com/tetsuroba/uniswap-universal-decoder)
 
