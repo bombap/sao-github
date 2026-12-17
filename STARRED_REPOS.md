@@ -1,7 +1,7 @@
 ---
 title: "Repo đã star của bombap"
 description: "Danh sách GitHub starred, tóm tắt tiếng Việt từ README."
-publishDate: 2026-12-16
+publishDate: 2026-12-17
 language: vi
 ---
 
@@ -9,7 +9,7 @@ language: vi
 
 Tổng hợp tự động bởi GitHub Actions. Tóm tắt tiếng Việt do AI đọc README của từng repo.
 
-*Cập nhật: 2026-12-16T08:54:13Z*  
+*Cập nhật: 2026-12-17T00:48:43Z*  
 *375 repository · 11 nhóm · 298 đã có tóm tắt AI*
 
 | Nhóm | File Markdown | Số repo | Nội dung |

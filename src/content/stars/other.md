@@ -1,7 +1,7 @@
 ---
 title: "Khác"
 description: "Repo không khớp các nhóm trên."
-publishDate: 2026-12-16
+publishDate: 2026-12-17
 language: vi
 category: "Khác"
 count: 57
@@ -21,7 +21,7 @@ Kho playlist IPTV công khai từ khắp nơi trên thế giới, chỉ gồm li
 
 *Mô tả gốc:* Collection of publicly available IPTV channels from all over the world
 
-`TypeScript` · **146,893** stars · 16/12/2026
+`TypeScript` · **146,946** stars · 17/12/2026
 
 `iptv` `m3u` `playlist` `streams` `tv`
 
@@ -31,7 +31,7 @@ Không gian làm việc all-in-one mã mở, ưu tiên local-first: gộp tài l
 
 *Mô tả gốc:* There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 
-`TypeScript` · **82,972** stars · 16/12/2026
+`TypeScript` · **82,998** stars · 17/12/2026
 
 `app` `crdt` `editor` `electron` `knowledge-base` `markdown`
 
@@ -41,7 +41,7 @@ Dự án giáo dục mô phỏng quỹ đầu tư với các agent AI đưa ra q
 
 *Mô tả gốc:* An AI Hedge Fund Team
 
-`Python` · **65,130** stars · 16/12/2026
+`Python` · **65,134** stars · 17/12/2026
 
 ### [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop)
 
@@ -49,7 +49,7 @@ Dự án giáo dục mô phỏng quỹ đầu tư với các agent AI đưa ra q
 
 *Mô tả gốc:* Pear 🍐 is extension for music player
 
-`TypeScript` · **34,247** stars · 16/12/2026
+`TypeScript` · **34,252** stars · 16/12/2026
 
 `desktop-app` `electron` `linux` `mac` `macosx` `music`
 
@@ -59,7 +59,7 @@ Nền tảng mã nguồn mở all-in-one cho quản lý dự án, chat, CRM, HRM
 
 *Mô tả gốc:* Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)
 
-`TypeScript` · **28,349** stars · 16/12/2026
+`TypeScript` · **28,351** stars · 16/12/2026
 
 `applicant-tracking-system` `chat-application` `crm` `crm-platform` `hrms` `human-resources`
 
@@ -67,7 +67,7 @@ Nền tảng mã nguồn mở all-in-one cho quản lý dự án, chat, CRM, HRM
 
 Elegant reading of real-time and hottest news
 
-`TypeScript` · **22,742** stars · 16/12/2026
+`TypeScript` · **22,746** stars · 17/12/2026
 
 `elegant` `news`
 
@@ -77,7 +77,7 @@ Mã nguồn ứng dụng Bluesky Social (React Native/TypeScript) cho web, iOS v
 
 *Mô tả gốc:* The Bluesky Social application for Web, iOS, and Android
 
-`TypeScript` · **18,446** stars · 16/12/2026
+`TypeScript` · **18,446** stars · 17/12/2026
 
 ### [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant)
 
@@ -85,7 +85,7 @@ Framework multi-agent tự lập kế hoạch, viết và kiểm thử phần m�
 
 *Mô tả gốc:* Autonomous multi-session AI coding
 
-`TypeScript` · **14,632** stars · 15/12/2026
+`TypeScript` · **14,633** stars · 16/12/2026
 
 ### [star-history/star-history](https://github.com/star-history/star-history)
 
@@ -103,7 +103,7 @@ Thư viện schema nhỏ gọn, type-safe để validate và suy luận kiểu d
 
 *Mô tả gốc:* The modular and type safe schema library for validating structural data 🤖
 
-`TypeScript` · **9,171** stars · 16/12/2026
+`TypeScript` · **9,171** stars · 17/12/2026
 
 `bundle-size` `form-validation` `modular` `parsing` `runtime` `runtime-validation`
 
@@ -113,7 +113,7 @@ Helium là thư viện Python bọc Selenium, điều khiển Chrome/Firefox b�
 
 *Mô tả gốc:* Lighter web automation with Python
 
-`Python` · **8,338** stars · 15/12/2026
+`Python` · **8,339** stars · 16/12/2026
 
 `chrome` `firefox` `helium` `python` `python3` `selenium`
 
@@ -121,19 +121,19 @@ Helium là thư viện Python bọc Selenium, điều khiển Chrome/Firefox b�
 
 Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
 
-`TypeScript` · **8,072** stars · 15/12/2026
+`TypeScript` · **8,074** stars · 16/12/2026
 
 ### [Augani/openreel-video](https://github.com/Augani/openreel-video)
 
 OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks.
 
-`TypeScript` · **6,799** stars · 16/12/2026
+`TypeScript` · **6,802** stars · 16/12/2026
 
 ### [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor)
 
 Effort free video editing!
 
-`Nim` · **6,454** stars · 16/12/2026
+`Nim` · **6,469** stars · 17/12/2026
 
 `audio` `audio-editing` `audio-processing` `automatic` `nim` `video`
 
@@ -141,7 +141,7 @@ Effort free video editing!
 
 Chat Demo
 
-`TypeScript` · **5,806** stars · 16/12/2026
+`TypeScript` · **5,817** stars · 16/12/2026
 
 ### [OpenHealthForAll/open-health](https://github.com/OpenHealthForAll/open-health)
 
@@ -157,7 +157,7 @@ Trợ lý sức khỏe AI dùng dữ liệu cá nhân (xét nghiệm, khám, tri
 
 Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt
 
-`Python` · **3,854** stars · 16/12/2026
+`Python` · **3,857** stars · 16/12/2026
 
 `deep-learning` `on-device-ml` `real-time` `speech-synthesis` `text-to-speech` `tts`
 
@@ -167,7 +167,7 @@ Công cụ mã nguồn mở tạo trang cá nhân từ CV PDF nhờ LLM, có xá
 
 *Mô tả gốc:* LinkedIn -> personal site generator
 
-`TypeScript` · **3,123** stars · 14/12/2026
+`TypeScript` · **3,124** stars · 16/12/2026
 
 ### [magnum6actual/flipoff](https://github.com/magnum6actual/flipoff)
 
@@ -189,7 +189,7 @@ Thư viện/kỹ thuật khiến mô hình AI tự phản biện nhiều vòng: 
 
 Kho mẫu và hướng dẫn tạo wrap tùy chỉnh cho hình 3D xe Tesla trong Paint Shop. Dùng khi muốn thiết kế skin riêng rồi tải lên xe qua app hoặc USB.
 
-`—` · **2,180** stars · 16/12/2026
+`—` · **2,185** stars · 16/12/2026
 
 ### [VolodymyrBaydalka/docxjs](https://github.com/VolodymyrBaydalka/docxjs)
 
@@ -217,7 +217,7 @@ Kho ví dụ, bài tập và thư viện mã nguồn mở cho khóa AI Hero, hư
 
 *Mô tả gốc:* AI Hero's open-source examples and course material. Learn AI Engineering with a single repo.
 
-`TypeScript` · **1,975** stars · 16/12/2026
+`TypeScript` · **1,976** stars · 16/12/2026
 
 `ai` `typescript`
 
@@ -233,7 +233,7 @@ Kho ví dụ, bài tập và thư viện mã nguồn mở cho khóa AI Hero, hư
 
 Hệ thống dịch giọng nói chạy hoàn toàn offline trên thiết bị, dùng Gemma 4/LiteRT-LM kèm giao diện web tối ưu màn hình nhỏ. Phù hợp Raspberry Pi 5 hoặc kiosk cầm tay cần micro, loa và dịch realtime không phụ thuộc mạng.
 
-`JavaScript` · **1,689** stars · 15/12/2026
+`JavaScript` · **1,690** stars · 16/12/2026
 
 ### [ashuoAI/SHUO-Canvas](https://github.com/ashuoAI/SHUO-Canvas)
 
@@ -247,7 +247,7 @@ Bộ prompt (chạy trên mô hình suy luận như Gemini 2.5 Pro) để mở r
 
 *Mô tả gốc:* AI 味去除 - 仅在 Gemini 2.5 Pro 上测试通过
 
-`—` · **1,223** stars · 11/12/2026
+`—` · **1,224** stars · 16/12/2026
 
 ### [antfu/starter-ts](https://github.com/antfu/starter-ts)
 
@@ -255,7 +255,7 @@ Template khởi tạo thư viện TypeScript (kiểu Anthony Fu), có sẵn lint
 
 *Mô tả gốc:* Starter template for TypeScript library
 
-`TypeScript` · **933** stars · 15/12/2026
+`TypeScript` · **932** stars · 16/12/2026
 
 ### [yorkeccak/finance](https://github.com/yorkeccak/finance)
 
@@ -271,7 +271,7 @@ Bản mã nguồn mở mô phỏng Alpha Arena: benchmark AI giao dịch crypto 
 
 *Mô tả gốc:* A opensource AI trading platform in real market,
 
-`TypeScript` · **810** stars · 15/12/2026
+`TypeScript` · **809** stars · 17/12/2026
 
 ### [khaphanspace/gonhanh.org](https://github.com/khaphanspace/gonhanh.org)
 
@@ -287,7 +287,7 @@ SDK AI cực nhẹ, tương thích OpenAI, chạy được trên browser, edge v
 
 *Mô tả gốc:* 🤖💬 AI SDK, extra small.
 
-`TypeScript` · **671** stars · 11/12/2026
+`TypeScript` · **670** stars · 17/12/2026
 
 `ai` `ollama` `openai` `typescript` `xsai`
 
@@ -313,7 +313,7 @@ Thư viện tạo file DOCX từ mẫu có placeholder, chạy được trên No
 
 Private, unlimited background removal that runs in your browser.
 
-`TypeScript` · **519** stars · 16/12/2026
+`TypeScript` · **524** stars · 16/12/2026
 
 ### [kepano/defuddle-cli](https://github.com/kepano/defuddle-cli)
 
@@ -337,7 +337,7 @@ Sync screenplays with video. Evaluate AI-generated footage. Analyze script-to-sc
 
 3d assets api and mcp
 
-`TypeScript` · **373** stars · 13/12/2026
+`TypeScript` · **374** stars · 16/12/2026
 
 ### [haydenbleasel/eververse](https://github.com/haydenbleasel/eververse)
 
