@@ -39,7 +39,7 @@ SDK JavaScript/TypeScript chính thức (thế hệ kế tiếp của web3.js) �
 
 *Mô tả gốc:* Solana JavaScript SDK
 
-`TypeScript` · **705** stars · 15/12/2026
+`TypeScript` · **705** stars · 17/12/2026
 
 `blockchain` `sdk-js` `solana` `web3`
 
@@ -57,7 +57,7 @@ Backend Node và frontend mẫu tích hợp API lịch sử giao dịch Solana c
 
 *Mô tả gốc:* Solana Trades API
 
-`TypeScript` · **166** stars · 14/12/2026
+`TypeScript` · **166** stars · 17/12/2026
 
 `api` `holders` `launchlab` `markets` `meteora` `pools`
 
