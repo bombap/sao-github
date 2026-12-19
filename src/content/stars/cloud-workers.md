@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare / Gateway"
 description: "Workers, Hono, AI gateway, serverless."
-publishDate: 2026-12-18
+publishDate: 2026-12-19
 language: vi
 category: "Cloudflare / Gateway"
 count: 30
@@ -19,7 +19,7 @@ Workers, Hono, AI gateway, serverless.
 
 Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
 
-`Python` · **38,433** stars · 18/12/2026
+`Python` · **38,465** stars · 19/12/2026
 
 ### [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)
 
@@ -27,7 +27,7 @@ Template monorepo SaaS full-stack với React 19, tRPC, Drizzle/Neon, Better Aut
 
 *Mô tả gốc:* Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fast web apps.
 
-`TypeScript` · **23,749** stars · 18/12/2026
+`TypeScript` · **23,746** stars · 19/12/2026
 
 `better-auth` `boilerplate` `bun` `cloudflare` `cloudflare-workers` `drizzle-orm`
 
@@ -37,7 +37,7 @@ Phần mềm quản lý dự án mã mở, giao diện gọn, tự host và ưu 
 
 *Mô tả gốc:* ⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud.
 
-`TypeScript` · **10,104** stars · 18/12/2026
+`TypeScript` · **10,110** stars · 19/12/2026
 
 `hono` `issue-management` `issue-tracker` `jira-alternative` `kanban` `linear-alternative`
 
@@ -45,7 +45,7 @@ Phần mềm quản lý dự án mã mở, giao diện gọn, tự host và ưu 
 
 Email and Workspace, open-source for Professionals and Teams
 
-`TypeScript` · **9,289** stars · 18/12/2026
+`TypeScript` · **9,304** stars · 19/12/2026
 
 `cloudflare` `cloudflare-workers` `email` `mailflare` `open-source`
 
@@ -81,7 +81,7 @@ Thư viện worker pool Node.js siêu nhẹ (fork Piscina), hỗ trợ worker th
 
 *Mô tả gốc:* 🧵 A minimal and tiny Node.js Worker Thread Pool implementation (38KB)
 
-`TypeScript` · **1,608** stars · 18/12/2026
+`TypeScript` · **1,609** stars · 19/12/2026
 
 `fast` `hacktoberfest` `minimal` `nodejs` `performance` `pooling`
 
@@ -89,7 +89,7 @@ Thư viện worker pool Node.js siêu nhẹ (fork Piscina), hỗ trợ worker th
 
 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account
 
-`JavaScript` · **1,486** stars · 18/12/2026
+`JavaScript` · **1,488** stars · 19/12/2026
 
 `awesome` `awesome-list` `cloudflare` `cloudflare-workers` `self-hosted`
 
@@ -97,7 +97,7 @@ Thư viện worker pool Node.js siêu nhẹ (fork Piscina), hỗ trợ worker th
 
 Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 
-`TypeScript` · **1,309** stars · 18/12/2026
+`TypeScript` · **1,311** stars · 19/12/2026
 
 `android` `browser-automation` `bun` `camoufox` `cli` `cloudflare`
 
@@ -107,7 +107,7 @@ Công cụ Python quét các subreddit về AI, phân tích bài/ảnh/video/web
 
 *Mô tả gốc:* Stay ahead of AI trends with automated Reddit insights! 🚀 This tool scans AI-related Reddit communities in English & Chinese, using Reddit Official API, DeepSeek V4.1 by OpenRouter to analyze posts, summarize key discussions, and track trends. Daily rankings hot topics—catch emerging trends before they go mainstream! (Updated every 6 AM CDT)
 
-`Python` · **879** stars · 15/12/2026
+`Python` · **880** stars · 19/12/2026
 
 `ai` `deepseek-r1` `ranking` `reports` `trend`
 
@@ -127,7 +127,7 @@ Công cụ quản lý SSH chạy trên Cloudflare Workers/Edge, có dashboard k�
 
 *Mô tả gốc:* A web-based SSH solution that can be deployed on Cloudflare Workers.
 
-`TypeScript` · **671** stars · 18/12/2026
+`TypeScript` · **672** stars · 19/12/2026
 
 ### [supermemoryai/backend-api-kit](https://github.com/supermemoryai/backend-api-kit)
 
@@ -171,7 +171,7 @@ Gateway API AI serverless (Vercel/Cloudflare) hoặc CLI local, một endpoint c
 
 *Mô tả gốc:* Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) | Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 429 cooldown, balance probe & local CLI | Free Cloudflare/Vercel/Docker deploy
 
-`TypeScript` · **131** stars · 09/12/2026
+`TypeScript` · **132** stars · 19/12/2026
 
 `ai-gateway` `anthropic` `antigravity` `api-gateway` `claude-code` `cli`
 
