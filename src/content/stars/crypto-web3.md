@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-20
+publishDate: 2026-12-22
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11
@@ -61,17 +61,17 @@ Backend Node và frontend mẫu tích hợp API lịch sử giao dịch Solana c
 
 `api` `holders` `launchlab` `markets` `meteora` `pools`
 
+### [modengsir/blender-video-workflows](https://github.com/modengsir/blender-video-workflows)
+
+两套 Codex + Blender 工作流：参考视频复刻与原创白模动画 → 提示词 → AI 视频生成
+
+`—` · **116** stars · 21/12/2026
+
 ### [howardpen9/jetton-implementation-in-tact](https://github.com/howardpen9/jetton-implementation-in-tact)
 
 Mẫu hợp đồng Jetton (token chuẩn TON) viết bằng Tact, kèm lưu ý TEP-74 và luồng transfer qua ví Jetton của người gửi. Dành cho dev bắt đầu phát hành hoặc tùy biến token trên TON.
 
 `TypeScript` · **116** stars · 03/12/2026
-
-### [modengsir/blender-video-workflows](https://github.com/modengsir/blender-video-workflows)
-
-两套 Codex + Blender 工作流：参考视频复刻与原创白模动画 → 提示词 → AI 视频生成
-
-`—` · **115** stars · 16/12/2026
 
 ### [cxcx-ai/solana-dex-parser](https://github.com/cxcx-ai/solana-dex-parser)
 
