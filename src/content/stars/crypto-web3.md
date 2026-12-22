@@ -39,7 +39,7 @@ SDK JavaScript/TypeScript chính thức (thế hệ kế tiếp của web3.js) �
 
 *Mô tả gốc:* Solana JavaScript SDK
 
-`TypeScript` · **707** stars · 19/12/2026
+`TypeScript` · **708** stars · 22/12/2026
 
 `blockchain` `sdk-js` `solana` `web3`
 

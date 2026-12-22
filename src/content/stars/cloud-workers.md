@@ -19,17 +19,17 @@ Workers, Hono, AI gateway, serverless.
 
 Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
 
-`Python` · **38,524** stars · 22/12/2026
+`Python` · **38,548** stars · 22/12/2026
 
 ### [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)
 
 Template monorepo SaaS full-stack với React 19, tRPC, Drizzle/Neon, Better Auth và Stripe, deploy edge qua Cloudflare Workers. Phù hợp khởi tạo sản phẩm SaaS type-safe từ database tới UI, có sẵn auth và thanh toán.
 
-*Mô tả gốc:* Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fast web apps.
+*Mô tả gốc:* Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.
 
-`TypeScript` · **23,748** stars · 21/12/2026
+`TypeScript` · **23,749** stars · 22/12/2026
 
-`better-auth` `boilerplate` `bun` `cloudflare` `cloudflare-workers` `drizzle-orm`
+`better-auth` `bun` `cloudflare-workers` `drizzle-orm` `git-worktrees` `hono`
 
 ### [usekaneo/kaneo](https://github.com/usekaneo/kaneo)
 
@@ -37,7 +37,7 @@ Phần mềm quản lý dự án mã mở, giao diện gọn, tự host và ưu 
 
 *Mô tả gốc:* ⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud.
 
-`TypeScript` · **10,138** stars · 22/12/2026
+`TypeScript` · **10,147** stars · 22/12/2026
 
 `hono` `issue-management` `issue-tracker` `jira-alternative` `kanban` `linear-alternative`
 
@@ -45,7 +45,7 @@ Phần mềm quản lý dự án mã mở, giao diện gọn, tự host và ưu 
 
 Email and Workspace, open-source for Professionals and Teams
 
-`TypeScript` · **9,343** stars · 21/12/2026
+`TypeScript` · **9,391** stars · 22/12/2026
 
 `cloudflare` `cloudflare-workers` `email` `mailflare` `open-source`
 
@@ -55,7 +55,7 @@ Nền tảng vibe coding mã mở trên Cloudflare: mô tả ý tưởng, agent 
 
 *Mô tả gốc:* An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack
 
-`TypeScript` · **5,510** stars · 20/12/2026
+`TypeScript` · **5,513** stars · 22/12/2026
 
 `ai` `cloudflare-workers` `coding-agent` `durable-objects` `text-to-app` `vibe-coding`
 
@@ -73,7 +73,7 @@ Bộ scaffold docs Astro đưa layout, component và content vào repo dưới d
 
 *Mô tả gốc:* Docs for humans and agents, built on Astro
 
-`TypeScript` · **1,816** stars · 12/12/2026
+`TypeScript` · **1,817** stars · 22/12/2026
 
 ### [tinylibs/tinypool](https://github.com/tinylibs/tinypool)
 
@@ -89,7 +89,7 @@ Thư viện worker pool Node.js siêu nhẹ (fork Piscina), hỗ trợ worker th
 
 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account
 
-`JavaScript` · **1,492** stars · 21/12/2026
+`JavaScript` · **1,499** stars · 22/12/2026
 
 `awesome` `awesome-list` `cloudflare` `cloudflare-workers` `self-hosted`
 
@@ -97,7 +97,7 @@ Thư viện worker pool Node.js siêu nhẹ (fork Piscina), hỗ trợ worker th
 
 Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 
-`TypeScript` · **1,316** stars · 21/12/2026
+`TypeScript` · **1,362** stars · 22/12/2026
 
 `android` `browser-automation` `bun` `camoufox` `cli` `cloudflare`
 
@@ -127,7 +127,7 @@ Công cụ quản lý SSH chạy trên Cloudflare Workers/Edge, có dashboard k�
 
 *Mô tả gốc:* A web-based SSH solution that can be deployed on Cloudflare Workers.
 
-`TypeScript` · **672** stars · 19/12/2026
+`TypeScript` · **671** stars · 22/12/2026
 
 ### [supermemoryai/backend-api-kit](https://github.com/supermemoryai/backend-api-kit)
 

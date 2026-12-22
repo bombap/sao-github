@@ -9,7 +9,7 @@ language: vi
 
 Tổng hợp tự động bởi GitHub Actions. Tóm tắt tiếng Việt do AI đọc README của từng repo.
 
-*Cập nhật: 2026-12-22T01:14:49Z*  
+*Cập nhật: 2026-12-22T23:44:13Z*  
 *376 repository · 11 nhóm · 297 đã có tóm tắt AI*
 
 | Nhóm | File Markdown | Số repo | Nội dung |
