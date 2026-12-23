@@ -1,7 +1,7 @@
 ---
 title: "Crypto / Solana / Web3"
 description: "DEX, protocol, bot, SDK on-chain."
-publishDate: 2026-12-22
+publishDate: 2026-12-23
 language: vi
 category: "Crypto / Solana / Web3"
 count: 11
@@ -21,7 +21,7 @@ Ví dụ sandwich trên cặp Uniswap V2: đọc mempool, tính lãi/gas và b�
 
 *Mô tả gốc:* A practical example on how to perform sandwich attacks on Ethereum
 
-`Solidity` · **2,206** stars · 01/12/2026
+`Solidity` · **2,205** stars · 23/12/2026
 
 ### [mouseless0x/rusty-sando](https://github.com/mouseless0x/rusty-sando)
 
@@ -29,7 +29,7 @@ Bot MEV sandwich viết bằng Rust/Huff, mô phỏng và gửi sandwich Uniswap
 
 *Mô tả gốc:* Implementation of a competitive v2/v3 multi-meat MEV sandwich bot written using Rust and Huff.
 
-`Rust` · **866** stars · 18/12/2026 · **đã archive**
+`Rust` · **865** stars · 23/12/2026 · **đã archive**
 
 `evm` `huff` `mev` `rust` `sandwich`
 
@@ -39,7 +39,7 @@ SDK JavaScript/TypeScript chính thức (thế hệ kế tiếp của web3.js) �
 
 *Mô tả gốc:* Solana JavaScript SDK
 
-`TypeScript` · **708** stars · 22/12/2026
+`TypeScript` · **707** stars · 23/12/2026
 
 `blockchain` `sdk-js` `solana` `web3`
 
@@ -49,7 +49,7 @@ Triển khai cặp token ERC20–ERC721 liên kết (theo hướng ERC-7631): ch
 
 *Mô tả gốc:* Implementation of a co-joined ERC20 and ERC721 pair.
 
-`Solidity` · **562** stars · 19/12/2026
+`Solidity` · **563** stars · 23/12/2026
 
 ### [vybenetwork/solana-trades-api](https://github.com/vybenetwork/solana-trades-api)
 
@@ -65,7 +65,7 @@ Backend Node và frontend mẫu tích hợp API lịch sử giao dịch Solana c
 
 两套 Codex + Blender 工作流：参考视频复刻与原创白模动画 → 提示词 → AI 视频生成
 
-`—` · **116** stars · 21/12/2026
+`—` · **117** stars · 23/12/2026
 
 ### [howardpen9/jetton-implementation-in-tact](https://github.com/howardpen9/jetton-implementation-in-tact)
 
