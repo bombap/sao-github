@@ -1,7 +1,7 @@
 ---
 title: "Self-host / DevOps / SaaS"
 description: "PaaS, ERP, CMS, automation, starter kit."
-publishDate: 2026-12-24
+publishDate: 2026-12-25
 language: vi
 category: "Self-host / DevOps / SaaS"
 count: 6
@@ -21,7 +21,7 @@ Danh sách chọn lọc phần mềm tự do để tự host trên server thay c
 
 *Mô tả gốc:* A list of Free Software network services and web applications which can be hosted on your own servers
 
-`—` · **349,490** stars · 24/12/2026
+`—` · **349,793** stars · 25/12/2026
 
 `awesome` `awesome-list` `cloud` `free-software` `hosting` `privacy`
 
@@ -31,7 +31,7 @@ Framework Node.js/TypeScript theo kiến trúc kiểu Angular để xây API và
 
 *Mô tả gốc:* A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀
 
-`TypeScript` · **77,421** stars · 24/12/2026
+`TypeScript` · **77,445** stars · 25/12/2026
 
 `framework` `hacktoberfest` `javascript` `javascript-framework` `microservices` `nest`
 
@@ -41,7 +41,7 @@ PaaS mã nguồn mở tự host, thay Heroku/Netlify/Vercel, quản lý server, 
 
 *Mô tả gốc:* An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
-`PHP` · **68,646** stars · 24/12/2026
+`PHP` · **68,674** stars · 25/12/2026
 
 `coolify` `databases` `deployment` `docker` `docker-compose` `inertiajs`
 
@@ -51,7 +51,7 @@ Hệ ERP mã nguồn mở bao quát kế toán, đơn hàng, kho, sản xuất, 
 
 *Mô tả gốc:* Free and Open Source Enterprise Resource Planning (ERP)
 
-`Python` · **42,456** stars · 24/12/2026
+`Python` · **42,489** stars · 25/12/2026
 
 `accounting` `asset-management` `crm` `distribution` `erp` `erpnext`
 
@@ -61,7 +61,7 @@ Boilerplate SaaS Next.js miễn phí (thay ShipFast) với auth, thanh toán, em
 
 *Mô tả gốc:* Open Source Next.js Saas Boilerplate
 
-`TypeScript` · **1,715** stars · 22/12/2026
+`TypeScript` · **1,714** stars · 25/12/2026
 
 `boilerplate` `nextjs` `saas` `typescript`
 
@@ -71,5 +71,5 @@ Nền tảng ERP mã mở cho doanh nghiệp Việt: kế toán VAS (TT200), hó
 
 *Mô tả gốc:* VietERP Platform — Open-source ERP for Vietnamese enterprises
 
-`TypeScript` · **570** stars · 08/12/2026
+`TypeScript` · **571** stars · 25/12/2026
 
